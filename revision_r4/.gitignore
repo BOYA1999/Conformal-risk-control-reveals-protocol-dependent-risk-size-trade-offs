@@ -1,0 +1,10 @@
+inputs/
+checkpoints/
+rebuild/
+__pycache__/
+*.py[cod]
+*.download
+.local_validation/
+m7/inputs/
+m7/upstream/
+m7/upstream_code.zip

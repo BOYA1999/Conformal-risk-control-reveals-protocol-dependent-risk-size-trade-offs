@@ -1,5 +1,9 @@
 # Changelog
 
+## Revised manuscript code — 2026-12-03
+
+Added the fixed-positive, complete-partition comparison, five-split B-XAIC training and source-aligned pharmacophore analysis in [revision_r4](revision_r4/README.md). The public aggregate check reconstructs the revised budget and stability results. The original 66 checkpoint files are a separate dependency.
+
 ## Manuscript analysis freeze — 2026-09-13
 
 This update extends the earlier P01–P19 repository state to the version-matched P01–P24 analysis set.

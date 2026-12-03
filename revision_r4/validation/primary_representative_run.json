@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "scope": "Code-only synchronization: four representative preflight cells, three complete score/analysis cells, and workflow/population figure generation. Not a new 66-cell replay or 210-model training.",
+  "representative_preflight_cells": 4,
+  "repeat_and_metadata_invariance": true,
+  "primary_input_hashes_verified": 22,
+  "boundary_selfcheck": "PASS",
+  "explicit_set_validation": {
+    "status": "PASS",
+    "cells": 3,
+    "primary_operating_points": 36,
+    "scope": "Independent explicit set slicing validates all primary four-method global-fraction population-A alpha=.05/.10/.20 calibration minima and complete-test metrics. All policy population identity and saved test-ID coverage also checked. Adaptive sets checked separately by boundary tests and production monotonicity assertions."
+  },
+  "cells": [
+    {
+      "cell": "bxaic__indole__gin__seed42",
+      "score_arrays_equal": 18,
+      "score_file_sha256_equal": true,
+      "derived_csv_exact": [
+        "operating_points.csv",
+        "curves.csv",
+        "policy_path.csv",
+        "strata.csv",
+        "atom_metrics.csv"
+      ],
+      "derived_arrays_equal": 356
+    },
+    {
+      "cell": "bxaic__rings-count__gcn__seed42",
+      "score_arrays_equal": 18,
+      "score_file_sha256_equal": true,
+      "derived_csv_exact": [
+        "operating_points.csv",
+        "curves.csv",
+        "policy_path.csv",
+        "strata.csv",
+        "atom_metrics.csv"
+      ],
+      "derived_arrays_equal": 356
+    },
+    {
+      "cell": "google__benzene__gin__seed42",
+      "score_arrays_equal": 18,
+      "score_file_sha256_equal": true,
+      "derived_csv_exact": [
+        "operating_points.csv",
+        "curves.csv",
+        "policy_path.csv",
+        "strata.csv",
+        "atom_metrics.csv"
+      ],
+      "derived_arrays_equal": 356
+    }
+  ],
+  "figures_generated": [
+    "Figure1_workflow",
+    "Figure2_population_counts"
+  ],
+  "environment": {
+    "torch": "2.11.0+cu128",
+    "device": "NVIDIA GeForce RTX 5070"
+  },
+  "full_target_and_tolerance_replay_in_this_sync": false
+}

@@ -1,0 +1,16 @@
+{
+  "input_fetch": {
+    "status": "PASS",
+    "scope": "one missing small primary input downloaded from its pinned public URL; all 22 inputs verified",
+    "asset": "inputs/graph-attribution/benzene/benzene_traintest_indices.npz",
+    "bytes": 96488,
+    "sha256": "fef8c8842e8faf33a427a54b3bf801834060d57a1991f2d96dcab641bbad41dd"
+  },
+  "stale_analysis_guard": {
+    "status": "PASS",
+    "deliberate_input_hash_mismatch_rejected": true,
+    "original_marker_restored_exact": true
+  },
+  "data_and_models_are_ignored_local_validation_inputs": true,
+  "test_harness_note": "An initial UTF-8-only subprocess capture encountered Windows locale stderr; the check was repeated with byte capture and explicit UTF-8. No scientific code or outputs changed."
+}

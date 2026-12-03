@@ -1,0 +1,11 @@
+# Recorded Windows CPU scientific environment: Python 3.12.0.
+# A fresh install is not claimed as validated.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.11.0+cpu
+torch-geometric==2.5.0
+numpy==1.26.4
+pandas==2.3.3
+pyarrow==17.0.0
+scipy==1.17.1
+scikit-learn==1.8.0
+rdkit==2026.3.3

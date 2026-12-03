@@ -1,0 +1,158 @@
+[
+  {
+    "relative_path": "inputs/bxaic/data.csv",
+    "url": "https://huggingface.co/datasets/mproszewska/B-XAIC/resolve/c963b9ee34862b4115dccf7941ba55c9bee16ad0/data.csv",
+    "sha256": "14853568ece75e5c5666c7190e6402ce8d24b3dd3db171460e668c82c06344fc",
+    "bytes": 6545379
+  },
+  {
+    "relative_path": "inputs/bxaic/explanations.sdf",
+    "url": "https://huggingface.co/datasets/mproszewska/B-XAIC/resolve/c963b9ee34862b4115dccf7941ba55c9bee16ad0/explanations.sdf",
+    "sha256": "83c86a6366aff1db12a3e439ceab9a4f275508faf1beb5e1b8adb261465e70aa",
+    "bytes": 181231974
+  },
+  {
+    "relative_path": "inputs/graph-attribution/benzene/benzene_smiles.csv",
+    "url": "https://raw.githubusercontent.com/google-research/graph-attribution/03e7495379df26a21395b25c6a14d92dc27fc3b0/data/benzene/benzene_smiles.csv",
+    "sha256": "aa52389639d0989dc5bb726c364fbc38ed520468d6606d67679d24b7e6720a28",
+    "bytes": 1292715
+  },
+  {
+    "relative_path": "inputs/graph-attribution/benzene/benzene_traintest_indices.npz",
+    "url": "https://raw.githubusercontent.com/google-research/graph-attribution/03e7495379df26a21395b25c6a14d92dc27fc3b0/data/benzene/benzene_traintest_indices.npz",
+    "sha256": "fef8c8842e8faf33a427a54b3bf801834060d57a1991f2d96dcab641bbad41dd",
+    "bytes": 96488
+  },
+  {
+    "relative_path": "inputs/graph-attribution/benzene/y_true.npz",
+    "url": "https://raw.githubusercontent.com/google-research/graph-attribution/03e7495379df26a21395b25c6a14d92dc27fc3b0/data/benzene/y_true.npz",
+    "sha256": "50d99b8c80ac19410029175787fd993d0634e7dc7b94fbc93739cd1110963d2e",
+    "bytes": 3274
+  },
+  {
+    "relative_path": "inputs/graph-attribution/benzene/x_true.npz",
+    "url": "https://raw.githubusercontent.com/google-research/graph-attribution/03e7495379df26a21395b25c6a14d92dc27fc3b0/data/benzene/x_true.npz",
+    "sha256": "147786cae02df5b1b928b4c78148eb8c180793ba5a58b98b3e57da33ccd06f2f",
+    "bytes": 2707216
+  },
+  {
+    "relative_path": "inputs/graph-attribution/benzene/true_raw_attribution_datadicts.npz",
+    "url": "https://raw.githubusercontent.com/google-research/graph-attribution/03e7495379df26a21395b25c6a14d92dc27fc3b0/data/benzene/true_raw_attribution_datadicts.npz",
+    "sha256": "92db47ac62eecf9bcbb015ec1c5bfe6a7d32d5bdedd9a81ac4d42225acb68a9c",
+    "bytes": 1883979
+  },
+  {
+    "relative_path": "inputs/graph-attribution/logic7/logic7_smiles.csv",
+    "url": "https://raw.githubusercontent.com/google-research/graph-attribution/03e7495379df26a21395b25c6a14d92dc27fc3b0/data/logic7/logic7_smiles.csv",
+    "sha256": "7915107a397240cec3daf027d713db2bed107d19d9d941b6d36a4a334a5dfae8",
+    "bytes": 242784
+  },
+  {
+    "relative_path": "inputs/graph-attribution/logic7/logic7_traintest_indices.npz",
+    "url": "https://raw.githubusercontent.com/google-research/graph-attribution/03e7495379df26a21395b25c6a14d92dc27fc3b0/data/logic7/logic7_traintest_indices.npz",
+    "sha256": "707780a49c4d2e9f971b1ef52f6db300c4e8b1080de33265cddc404627e86481",
+    "bytes": 6997
+  },
+  {
+    "relative_path": "inputs/graph-attribution/logic7/y_true.npz",
+    "url": "https://raw.githubusercontent.com/google-research/graph-attribution/03e7495379df26a21395b25c6a14d92dc27fc3b0/data/logic7/y_true.npz",
+    "sha256": "20577c22a6975f20c033a2cf213df9108c10756e7971e83cdd6009f05f2896d5",
+    "bytes": 790
+  },
+  {
+    "relative_path": "inputs/graph-attribution/logic7/x_true.npz",
+    "url": "https://raw.githubusercontent.com/google-research/graph-attribution/03e7495379df26a21395b25c6a14d92dc27fc3b0/data/logic7/x_true.npz",
+    "sha256": "9b48ce0ad9aa147a8fafd4031563bb1e0323335cf5a7cd4b5d6228f2775fce9c",
+    "bytes": 968285
+  },
+  {
+    "relative_path": "inputs/graph-attribution/logic7/true_raw_attribution_datadicts.npz",
+    "url": "https://raw.githubusercontent.com/google-research/graph-attribution/03e7495379df26a21395b25c6a14d92dc27fc3b0/data/logic7/true_raw_attribution_datadicts.npz",
+    "sha256": "842a6985ee45f8a85a5e7294199cfa7fc866365357ff1bae371a7a23467b00b2",
+    "bytes": 664828
+  },
+  {
+    "relative_path": "inputs/graph-attribution/logic8/logic8_smiles.csv",
+    "url": "https://raw.githubusercontent.com/google-research/graph-attribution/03e7495379df26a21395b25c6a14d92dc27fc3b0/data/logic8/logic8_smiles.csv",
+    "sha256": "7c4d1863a2f6a026ef3dafc4c7f54519cdd75aa15ea1f298b08e64fa3b75d11d",
+    "bytes": 509759
+  },
+  {
+    "relative_path": "inputs/graph-attribution/logic8/logic8_traintest_indices.npz",
+    "url": "https://raw.githubusercontent.com/google-research/graph-attribution/03e7495379df26a21395b25c6a14d92dc27fc3b0/data/logic8/logic8_traintest_indices.npz",
+    "sha256": "138a7fbf52c6940a01d3838a2c431da0530d1eb58df64e02c8d3719ff99073a0",
+    "bytes": 13573
+  },
+  {
+    "relative_path": "inputs/graph-attribution/logic8/y_true.npz",
+    "url": "https://raw.githubusercontent.com/google-research/graph-attribution/03e7495379df26a21395b25c6a14d92dc27fc3b0/data/logic8/y_true.npz",
+    "sha256": "3e6a1b7e86dad945522fd9cf838d2366f785e16c73e8f37e608ef9d3d467d655",
+    "bytes": 1807
+  },
+  {
+    "relative_path": "inputs/graph-attribution/logic8/x_true.npz",
+    "url": "https://raw.githubusercontent.com/google-research/graph-attribution/03e7495379df26a21395b25c6a14d92dc27fc3b0/data/logic8/x_true.npz",
+    "sha256": "c48fdb8d0789e82a9c6c9c5a7b69bd139bcdaf946063bb1df13ad15d734a5a16",
+    "bytes": 1945281
+  },
+  {
+    "relative_path": "inputs/graph-attribution/logic8/true_raw_attribution_datadicts.npz",
+    "url": "https://raw.githubusercontent.com/google-research/graph-attribution/03e7495379df26a21395b25c6a14d92dc27fc3b0/data/logic8/true_raw_attribution_datadicts.npz",
+    "sha256": "749d6f00695f799aeb1a0e7194a5caa0a68d8c0e99b5f05ff9161ced03bf84b2",
+    "bytes": 1386095
+  },
+  {
+    "relative_path": "inputs/graph-attribution/logic10/logic10_smiles.csv",
+    "url": "https://raw.githubusercontent.com/google-research/graph-attribution/03e7495379df26a21395b25c6a14d92dc27fc3b0/data/logic10/logic10_smiles.csv",
+    "sha256": "a7bd976a7868bb6d1538909f2febb7ba80d3c39d65be852b3909bcc4eddb222e",
+    "bytes": 497222
+  },
+  {
+    "relative_path": "inputs/graph-attribution/logic10/logic10_traintest_indices.npz",
+    "url": "https://raw.githubusercontent.com/google-research/graph-attribution/03e7495379df26a21395b25c6a14d92dc27fc3b0/data/logic10/logic10_traintest_indices.npz",
+    "sha256": "227703522209d2fe9173d1b102d840f5e0aee4ada7ab3cfcada793dfb5b9b9b5",
+    "bytes": 13599
+  },
+  {
+    "relative_path": "inputs/graph-attribution/logic10/y_true.npz",
+    "url": "https://raw.githubusercontent.com/google-research/graph-attribution/03e7495379df26a21395b25c6a14d92dc27fc3b0/data/logic10/y_true.npz",
+    "sha256": "638811fae7c573152dbac5bcde1e71d70b3731f3966cac4427859cab5f05c022",
+    "bytes": 1545
+  },
+  {
+    "relative_path": "inputs/graph-attribution/logic10/x_true.npz",
+    "url": "https://raw.githubusercontent.com/google-research/graph-attribution/03e7495379df26a21395b25c6a14d92dc27fc3b0/data/logic10/x_true.npz",
+    "sha256": "66953b9267daf923b7027f3abe1c132908d907ea948270bfe27eb27a0e448623",
+    "bytes": 1941193
+  },
+  {
+    "relative_path": "inputs/graph-attribution/logic10/true_raw_attribution_datadicts.npz",
+    "url": "https://raw.githubusercontent.com/google-research/graph-attribution/03e7495379df26a21395b25c6a14d92dc27fc3b0/data/logic10/true_raw_attribution_datadicts.npz",
+    "sha256": "f8e8c1896fb0540b3523dda2a7540f26e0371779fdb13650a871fcf59a2138cb",
+    "bytes": 1308449
+  },
+  {
+    "relative_path": "m7/inputs/k4_2ar_split.parquet",
+    "url": "https://huggingface.co/datasets/klimczakjakubdev/pharmaco-explainer/resolve/fb38e88acd4b486a4ba9df74dccfa701e05d01b1/k4_2ar/k4_2ar_split.parquet",
+    "sha256": "42e27f2ef90e36c636018a300984f1fca09889951483236dba1f17c8dce06db7",
+    "bytes": 531373003
+  },
+  {
+    "relative_path": "m7/inputs/k4_2ar_labels.parquet",
+    "url": "https://huggingface.co/datasets/klimczakjakubdev/pharmaco-explainer/resolve/fb38e88acd4b486a4ba9df74dccfa701e05d01b1/k4_2ar/k4_2ar_labels.parquet",
+    "sha256": "2b8e6cb4bfdaa8c180695d6df405c8dde8c3c25cdeda52481fb03f0ad45114cb",
+    "bytes": 18366664
+  },
+  {
+    "relative_path": "m7/inputs/best_model_gcn_split_close_set.pth",
+    "url": "https://huggingface.co/datasets/klimczakjakubdev/pharmaco-explainer/resolve/fb38e88acd4b486a4ba9df74dccfa701e05d01b1/checkpoints/k4_2ar/best_model_gcn_split_close_set.pth",
+    "sha256": "1548a2942559b3c4705f95b510cc3dba30d23107e7f8d4ef1a76c04ad23b9c4b",
+    "bytes": 2982101
+  },
+  {
+    "relative_path": "m7/upstream_code.zip",
+    "url": "https://codeload.github.com/AdamSulek/pharmaco-explainer/zip/f40599677e52574b86d8e7ccc6dc842471519cbd",
+    "sha256": "5bc4301263666c0d25502c18966e56685921ed914188b8c05a4b43e5db68ba9f",
+    "bytes": 842623
+  }
+]

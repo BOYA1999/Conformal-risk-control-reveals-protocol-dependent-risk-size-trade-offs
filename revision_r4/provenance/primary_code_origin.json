@@ -1,0 +1,91 @@
+{
+  "source": "validated R3 portable candidate; scientific engines copied unchanged",
+  "files": [
+    {
+      "path": "code/adjudicate_calibration_tolerance.py",
+      "source_sha256": "ead842b84423479c2613fb54d3c234fbd09093c14179bf91b5c2de504fffa944",
+      "copied_exact": true
+    },
+    {
+      "path": "code/audit_calibration_tolerance.py",
+      "source_sha256": "43e48d5fc797d3ed0a0d8a217321206bcad0892bec76b177db0e317c88e91457",
+      "copied_exact": true
+    },
+    {
+      "path": "code/make_workflow_figures.py",
+      "source_sha256": "bc16755d3e2b7c82a753e90ba1835be8b29f23d299ffffaf5b09545b1358bdb9",
+      "copied_exact": true
+    },
+    {
+      "path": "code/score_fixed_positive.py",
+      "source_sha256": "d61e5a9e84b6626a73b28cb46fd903c25191e3b4b71c71a83ba771950e3eee65",
+      "copied_exact": true
+    },
+    {
+      "path": "code/score_target_sensitivity.py",
+      "source_sha256": "14a535dde2bad634f0bcd4e14ecf10b8a95ff8df17d62407b8faeff3604ccd45",
+      "copied_exact": true
+    },
+    {
+      "path": "engines/analysis/independent_validate.py",
+      "source_sha256": "568ef157387d5faec2032fa46bf0c5791382aaa9537b465bd32b0d8062043aa0",
+      "copied_exact": true
+    },
+    {
+      "path": "engines/analysis/make_summary.py",
+      "source_sha256": "d9932a85a37d1d8a4a5381946375be3cca0381ef41133bd21a40a2a2df6e4faf",
+      "copied_exact": true
+    },
+    {
+      "path": "engines/analysis/postprocess.py",
+      "source_sha256": "3bccb7a87eeb76359aa448ab2c0adc649c277b49604f13b92b5cc2a2b25be521",
+      "copied_exact": false,
+      "adaptation": "One caption text constant: replace draft X/Y/Z/W labels by final Figure 4/S1/5/S2; calculation AST unchanged",
+      "public_sha256": "90f8919e4956c789b50eb70c28df1791fdb77a8d30506bee6a5a5c80a2aa9b40"
+    },
+    {
+      "path": "engines/analysis/run_analysis.py",
+      "source_sha256": "82229822ef9f4ced4d4a5842d2c902d1633fe98c66ae7e24137011e8fa887b40",
+      "copied_exact": true
+    },
+    {
+      "path": "engines/analysis/target_independent_validate.py",
+      "source_sha256": "568ef157387d5faec2032fa46bf0c5791382aaa9537b465bd32b0d8062043aa0",
+      "copied_exact": true
+    },
+    {
+      "path": "engines/analysis/target_sensitivity_driver.py",
+      "source_sha256": "efdc59d3da362968028246c72dba2ff39cefb78ad263d9be9f3a10d917d621be",
+      "copied_exact": true
+    },
+    {
+      "path": "engines/analysis/README.md",
+      "source_sha256": "6a350ae3dcaeccdaa3361a3d640f675205ab9896f6a4294c3f4c46154faa101f",
+      "copied_exact": false,
+      "adaptation": "Public English method and execution documentation; removed internal workflow wording and obsolete status; scientific definitions retained",
+      "public_sha256": "4a05cdac3a2478ede49660076820b9e95a92cea49f00369329fdb92611e2f6a9"
+    },
+    {
+      "path": "requirements.txt",
+      "source_sha256": "9ded5e03216a94a871f47f6e6e8919d7115481cc247fde9bb1f5120dc8fd41f5",
+      "copied_exact": true
+    },
+    {
+      "path": "provenance/input_sources.json",
+      "source_sha256": "c3372ec7edd420001b1fd6f1eb1f3df69589a2aade0b5f96f2824561827536ab",
+      "copied_exact": true
+    },
+    {
+      "path": "provenance/task_partition_summary.csv",
+      "source_sha256": "94939067c38053c9c329a9703167e9cff479467e41d5e9ce2cd3566d0f20c4d2",
+      "copied_exact": true
+    },
+    {
+      "path": "provenance/analysis_definition.md",
+      "source_sha256": "bbe78b0653a686b02adf10327b1b13a94033ea81b60df780c357e07eef15534d",
+      "copied_exact": false,
+      "adaptation": "Public English method and execution documentation; removed internal workflow wording and obsolete status; scientific definitions retained",
+      "public_sha256": "8be182c5359902b6d9b1eefa8e0ff129945a00eedad1897f2d5b5bc23e0818ad"
+    }
+  ]
+}

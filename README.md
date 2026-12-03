@@ -1,6 +1,14 @@
 # MolXAI-CRC reproducibility package
 
-The current release contains the manuscript-matched analysis set frozen on 2026-09-13, with stable provenance identifiers P01–P24. For an immutable citation, use the commit or tagged archive associated with the release rather than the moving `main` branch.
+## December 2026 manuscript revision
+
+The current release of the reproduction code is in [revision_r4](revision_r4/README.md) for *Comparing atom-level explanations of molecular graph neural networks at a common missed-reference risk target*. It covers fixed-positive scoring on the original 66 models, calibration and analysis on the complete partitions, five-split B-XAIC training, and the pharmacophore case. The linked instructions distinguish public aggregate checks from runs that require external data or the original frozen weights.
+
+From a clean checkout, run `python -B revision_r4/verify_public.py` to reproduce the reported eight-task budgets, the split-0 IG stability comparison, and the PharmacoScore comparison from the included aggregate tables. The check uses the Python standard library. Cite a commit permalink when reporting a reproduction.
+
+## September 2026 analysis archive
+
+The following sections describe the earlier P01–P24 analyses frozen on 2026-09-13. Their results use the historical protocols.
 
 Code, frozen protocols and aggregate results for *Conformal risk control reveals protocol-dependent risk-size trade-offs*.
 
@@ -17,9 +25,9 @@ The central distinction is between reference-coverage risk, explanation size and
 
 The atom references have different origins and limitations. Literature alerts, computational pharmacophores and transformation-site proxies are not interchangeable with experimental causal atom labels. Result provenance is recorded separately for each analysis.
 
-## Verify the package
+## Historical package checks
 
-Run from this directory:
+These commands belong to the September package. Its uploaded provenance table and verifier use different schemas. Use the December command above for the revised manuscript.
 
 ```bash
 python -B -m unittest discover -s src -p "test_*.py"
@@ -31,7 +39,7 @@ The verifier checks source-free aggregate means and coverage, recorded replay st
 
 The three verification levels, actual input dependencies and checkpoint identities are listed in [metadata/reproducibility/README.md](metadata/reproducibility/README.md). Original author-trained checkpoints, score caches and molecule-level outputs are not publicly distributed; a file hash identifies an artifact but does not provide access to it.
 
-## Access boundary
+## Historical access boundary
 
 | Level | Publicly available here | Additional requirement |
 |---|---|---|

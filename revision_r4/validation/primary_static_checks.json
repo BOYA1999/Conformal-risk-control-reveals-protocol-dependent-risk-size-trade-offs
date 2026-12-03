@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "syntax_files_checked": 14,
+  "source_provenance_hashes_checked": 16,
+  "scientific_scorer_and_calibration_engine_byte_identical_to_validated_portable_source": true,
+  "postprocess_change": "Exactly one string constant: final figure-caption labels; numerical calculation AST unchanged.",
+  "public_input_manifest_records": 26,
+  "frozen_checkpoint_hash_records": 66
+}

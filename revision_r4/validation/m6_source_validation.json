@@ -1,0 +1,310 @@
+{
+  "status": "PASS",
+  "validation_scope": "Source-only synchronization: real full input preparation/partition identity checks, analysis boundary checks, and saved-table aggregate adapter checks. No new training or original-checkpoint rescore was executed in this validation.",
+  "prepared_molecules": 49999,
+  "bxaic_csv_sha256": "14853568ece75e5c5666c7190e6402ce8d24b3dd3db171460e668c82c06344fc",
+  "bxaic_sdf_sha256": "83c86a6366aff1db12a3e439ceab9a4f275508faf1beb5e1b8adb261465e70aa",
+  "official_split_task_partition_checks": 140,
+  "exact_split0_primary_loader_groups": 14,
+  "training_graphs_have_no_reference_masks": true,
+  "analysis_boundary_check": {
+    "status": "PASS",
+    "random_arrays": 240,
+    "metric_reference": "sklearn roc_auc_score and average_precision_score",
+    "checks": [
+      "integer counts",
+      "nested sets",
+      "endpoints",
+      "constant scores",
+      "ties",
+      "AUROC/AP",
+      "small-n fallback",
+      "empty-calibration fallback"
+    ]
+  },
+  "aggregate_reference_adapter": {
+    "status": "PASS",
+    "scope": "The unchanged aggregate-summary and fresh/frozen-pair sections were executed against saved 210-cell aggregate tables. Both primary-reference routes reproduce the saved outputs exactly. This check does not train models, regenerate scores or rescan predictor logits.",
+    "routes": [
+      {
+        "route": "snapshot",
+        "primary_source": "bundled frozen aggregate snapshot; not a checkpoint replay",
+        "comparison_source_sha256": "6c1e645ddbdb924b2742e7cc713dc5e7be095b7be7e08a5aa1d93e0dd26863ec",
+        "tables": [
+          {
+            "table": "frozen_vs_fresh_split0_cells.csv",
+            "rows": 252,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "frozen_vs_fresh_split0_panels.csv",
+            "rows": 12,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "frozen_vs_fresh_split0_task.csv",
+            "rows": 42,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "stability_architecture_panels.csv",
+            "rows": 24,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "stability_architecture_split_seed_points.csv",
+            "rows": 360,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "stability_backbone_paired_differences.csv",
+            "rows": 180,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "stability_cell_points.csv",
+            "rows": 1260,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "stability_five_split_points.csv",
+            "rows": 60,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "stability_five_split_ranges.csv",
+            "rows": 12,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "stability_panels_by_split.csv",
+            "rows": 60,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "stability_seed_panels.csv",
+            "rows": 36,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "stability_split_seed_panels.csv",
+            "rows": 180,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "stability_task_by_split.csv",
+            "rows": 210,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "stability_within_split_by_backbone.csv",
+            "rows": 120,
+            "exact_dataframe_match": true
+          }
+        ]
+      },
+      {
+        "route": "recomputed_table",
+        "primary_source": "recomputed primary analysis table",
+        "comparison_source_sha256": "766c376fd2c170ac6f25457fac5bffdc19a083c46a8c8548b9160f5c2d4a4a86",
+        "tables": [
+          {
+            "table": "frozen_vs_fresh_split0_cells.csv",
+            "rows": 252,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "frozen_vs_fresh_split0_panels.csv",
+            "rows": 12,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "frozen_vs_fresh_split0_task.csv",
+            "rows": 42,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "stability_architecture_panels.csv",
+            "rows": 24,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "stability_architecture_split_seed_points.csv",
+            "rows": 360,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "stability_backbone_paired_differences.csv",
+            "rows": 180,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "stability_cell_points.csv",
+            "rows": 1260,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "stability_five_split_points.csv",
+            "rows": 60,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "stability_five_split_ranges.csv",
+            "rows": 12,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "stability_panels_by_split.csv",
+            "rows": 60,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "stability_seed_panels.csv",
+            "rows": 36,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "stability_split_seed_panels.csv",
+            "rows": 180,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "stability_task_by_split.csv",
+            "rows": 210,
+            "exact_dataframe_match": true
+          },
+          {
+            "table": "stability_within_split_by_backbone.csv",
+            "rows": 120,
+            "exact_dataframe_match": true
+          }
+        ]
+      }
+    ],
+    "snapshot_vs_full_reference_pair_table_exact": true,
+    "summary_tables_excluding_two_copied_inputs_per_route": 12,
+    "matched_fresh_frozen_tables_included_in_12": 3
+  },
+  "source_only_inventory": [
+    {
+      "path": "engines/m6/execution_contract.md",
+      "sha256": "78fbd01cf33f73a7eac9dda4c4d7a14c42fcf9fcb5d46fc852ced7792b867159",
+      "bytes": 3447
+    },
+    {
+      "path": "engines/m6/expected_grid.json",
+      "sha256": "fba785662896e00f59b469ac1b95a114270772b05d05ddf524d8a3e78c5e744d",
+      "bytes": 34828
+    },
+    {
+      "path": "engines/m6/finalize_pipeline.py",
+      "sha256": "0cf2fd2f364de6cc9b5bd961c6df5326c1712a669e4f847a2ec16ec970b1b4d2",
+      "bytes": 2831
+    },
+    {
+      "path": "engines/m6/follow_analysis.py",
+      "sha256": "78ee8b0d3a29c44dc02f6b57b564c4f4bc5dde4590ebf66a165fc4a1a02fc6b0",
+      "bytes": 4162
+    },
+    {
+      "path": "engines/m6/make_stability_figure.py",
+      "sha256": "38258a2dc321461eb3ba5eadc18f3a5a6d64bbb0ee6e7c796e74783751f347b3",
+      "bytes": 3607
+    },
+    {
+      "path": "engines/m6/README.md",
+      "sha256": "332c72558b23ffb9c19dc11d86f68d643d0b93bef5d79b6b512cbb77649b1a6f",
+      "bytes": 6053
+    },
+    {
+      "path": "engines/m6/reference/frozen_primary_bxaic_operating_points.csv",
+      "sha256": "6c1e645ddbdb924b2742e7cc713dc5e7be095b7be7e08a5aa1d93e0dd26863ec",
+      "bytes": 34665
+    },
+    {
+      "path": "engines/m6/reference/provenance.json",
+      "sha256": "37a7059cbcedf4612c042ce1740aaf93b3df08b3fadd10508f4b2205ef2ba74c",
+      "bytes": 996
+    },
+    {
+      "path": "engines/m6/run_parallel.py",
+      "sha256": "86c9de18963404dc5686a7e5ae7cd94112972073fdf7880a35c052dee8323012",
+      "bytes": 3476
+    },
+    {
+      "path": "engines/m6/run_training_grid.py",
+      "sha256": "4987c9b0bb625e2bf7778053b64082d2c6a6779244fe90148f115a096e3bc5d5",
+      "bytes": 12946
+    },
+    {
+      "path": "engines/m6/run_worker.py",
+      "sha256": "550dfffdd3e9648e88a07c7a05dbbb0cd893b0fb018acc81049401762d20eef4",
+      "bytes": 3263
+    },
+    {
+      "path": "engines/m6/source/audit_calibration_tolerance.py",
+      "sha256": "03aaed46ca3647318b37203599caf32df028723a8f6826950c53de0445769741",
+      "bytes": 4788
+    },
+    {
+      "path": "engines/m6/source/run_analysis.py",
+      "sha256": "82229822ef9f4ced4d4a5842d2c902d1633fe98c66ae7e24137011e8fa887b40",
+      "bytes": 21714
+    },
+    {
+      "path": "engines/m6/source/score_fixed_positive.py",
+      "sha256": "3bcc3d98245190b6f4e979146569a49a34b45919b4799959e39d3cad53f6d04e",
+      "bytes": 13220
+    },
+    {
+      "path": "engines/m6/SOURCE_PROVENANCE.json",
+      "sha256": "14e2d63589eb3dc61bfd1fbb6f0c0d48780a9ca0aec5d0cb7c293a12494a1195",
+      "bytes": 8520
+    },
+    {
+      "path": "engines/m6/summarize_for_manuscript.py",
+      "sha256": "2216bd696700ba478076c00ffd6ab63f91f9c1aeb88ea846632a29604fc1f035",
+      "bytes": 6950
+    },
+    {
+      "path": "engines/m6/verify_complete_grid.py",
+      "sha256": "8c998e5bae8d9a67bddf46dc0a233eb6657592d0fec9a5b16ee941ecfdc27a0f",
+      "bytes": 2484
+    },
+    {
+      "path": "engines/m6/verify_inputs.py",
+      "sha256": "de491a4aa821d07240e44c23350ed67aabd36a4550404a576f8d25dbb1d33161",
+      "bytes": 1792
+    },
+    {
+      "path": "engines/m6/verify_training_repeat.py",
+      "sha256": "9bf9db6dc1084c5d4b717587de06eb9d9203da912872f848587571723998a86f",
+      "bytes": 2535
+    }
+  ],
+  "syntax_and_no_private_absolute_paths": "PASS",
+  "newly_trained_cells_in_this_validation": 0,
+  "configured_grid": {
+    "unique_cells": 210,
+    "per_split_cells": 42,
+    "official_splits": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "seeds": [
+      42,
+      123,
+      2026
+    ]
+  },
+  "publication_actions_part_of_validation": false,
+  "configured_module_files": 19,
+  "ignored_local_runtime_roots": [
+    "inputs/",
+    "checkpoints/",
+    "rebuild/"
+  ]
+}

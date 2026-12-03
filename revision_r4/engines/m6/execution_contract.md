@@ -1,0 +1,17 @@
+# Executed stability-analysis specification
+
+The configuration enumerates 210 cells in `expected_grid.json`: all five released B-XAIC split columns, seven tasks, two architectures and seeds 42, 123 and 2026. The original primary-panel checkpoints remain separate. Input identities are pinned by the revision package manifest; source SDF atom order is retained and source row 997 is excluded from every split.
+
+Within each task and official training split, sort each class by the SHA256 of its ChEMBL identifier and reserve the first rounded 12.5% for development. This selection precedes the fixed row exclusion, matching the original loader. Official validation is calibration; official test selects neither epochs nor policies. Fit/development graphs have labels but no reference masks.
+
+Training uses three layers and 32 hidden/output channels, GIN batch normalization or the original GCN defaults, global-add pooling and a two-logit head. Use inverse-class-frequency replacement sampling, batch size 128, Adam with learning rate 0.001 and weight decay 0.0001, cross-entropy, and gradient clipping at norm 2. Retain the best development AUROC state. The maximum is 100 epochs; stopping begins after epoch 10 with five epochs without an AUROC improvement greater than 0.00001. Early stopping retains the original softmax-probability AUROC protocol. Final predictor reporting separately uses the float64 logit margin to avoid probability saturation.
+
+Deterministic PyTorch algorithms are enabled, TF32 is disabled and the scorer uses four CPU threads. Repetition is only guaranteed empirically for the tested environment and batch shapes. The pilot repeats one complete same-seed training run; finalization repeats a second designated coordinate. Neither check establishes identical training for all hardware or every untested cell.
+
+All four scores target class-1 logit: IG uses a zero-feature baseline and 20 right-endpoint integration steps, GradInput sums signed feature-gradient products, Saliency sums absolute feature gradients, and occlusion subtracts the logit after zeroing one atom's features. Graph edges stay fixed. The score function reads graph features and topology, not labels or reference masks. Complete calibration/test populations, including empty references, are scored.
+
+The analysis snapshot uses the original numerical comparison corrected risk <= alpha + 1e-14. Integer arithmetic defines global-fraction atom counts; risks and adaptive thresholds remain floating-point quantities. Finalization compares strict floating thresholds and exact Fraction arithmetic at near-boundary selections. All scientific formulas are unchanged in this portable source export.
+
+The primary stability summary calibrates population A, the global integer-fraction family, at alpha 0.10. Average six models within task and tasks equally, separately for seven B-XAIC tasks and four tasks excluding B/P/X. Split/seed/backbone ranges describe computational variation; overlapping partitions are not independent external replicates. The fresh/frozen comparison records whether it used a newly recomputed primary table or the bundled aggregate snapshot.
+
+Use the package-root `run_rebuild.py` entry described in README.md. Outputs stay under the package's `rebuild/m6` directory. This source export contains no precomputed model weights or score caches and makes no claim that merely copying the code re-executes the 210 models.

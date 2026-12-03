@@ -1,0 +1,39 @@
+{
+  "description": "Aggregate per-cell policy reference from the original frozen fixed-positive analysis, subsetted without numeric reformatting. This snapshot is not a new checkpoint replay.",
+  "source_table_sha256": "766c376fd2c170ac6f25457fac5bffdc19a083c46a8c8548b9160f5c2d4a4a86",
+  "subset_sha256": "6c1e645ddbdb924b2742e7cc713dc5e7be095b7be7e08a5aa1d93e0dd26863ec",
+  "rows": 252,
+  "frozen_predictor_cells": 42,
+  "methods": [
+    "ig",
+    "gradinput",
+    "saliency",
+    "occlusion",
+    "random",
+    "reference_first"
+  ],
+  "columns": [
+    "family",
+    "task",
+    "model",
+    "seed",
+    "method",
+    "alpha",
+    "population",
+    "set_family",
+    "comparator",
+    "retained_nonempty",
+    "retained_all",
+    "risk_nonempty",
+    "risk_all",
+    "q"
+  ],
+  "excludes": [
+    "molecule identifiers",
+    "molecular labels",
+    "atom references",
+    "attribution scores",
+    "model weights"
+  ],
+  "numeric_strings_preserved": true
+}

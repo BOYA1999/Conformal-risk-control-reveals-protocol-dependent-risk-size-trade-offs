@@ -1,0 +1,113 @@
+{
+  "source_bundle": "executed version-matched local reconstruction candidate",
+  "scientific_scope": "R4 uses the same M7 numerical analysis as R3; no score, population, target or calibration changes",
+  "files": [
+    {
+      "file": "run_m7.py",
+      "candidate_sha256": "fc1ee386e98c5b7793238f8d9feb463936665883324543010b5af80545694526",
+      "public_sha256": "d1af2fd1ff6cf0e76e4026d9d1c4338cf3bc12582bb6896ada60e6fd6d9af968",
+      "changes": [
+        "Create output directory; verify upstream/input hashes before module or checkpoint loading; use public documentation pointer.",
+        "Expose --help and reject unknown options before asset loading; --pilot and full scientific behavior retained."
+      ]
+    },
+    {
+      "file": "verify_m7.py",
+      "candidate_sha256": "784be230007116bf842291318448feea29f23a3ea795c63b4b56c4fc4c97a8ee",
+      "public_sha256": "b932423c7ddd263e50526ced236e76cb6128838735a74c650f4c888a48b4884d",
+      "changes": [
+        "Verify the same frozen 1,024-ID ordered selection by SHA256, avoiding an unpublished auxiliary data file; remove inherited visual-QA claim from numerical execution."
+      ]
+    },
+    {
+      "file": "new_policy_controls.py",
+      "candidate_sha256": "e2ca387d234aa761662d03325e94616582e93f13423b6f2cdf2c69e9b639284e",
+      "public_sha256": "a3439714be24bf3e20f55550b5f739bb73dd8f013dea9097cc86bca3f47300e6",
+      "changes": [
+        "Candidate source content unchanged apart from text-file line ending serialization."
+      ]
+    },
+    {
+      "file": "make_figure.py",
+      "candidate_sha256": "91df618d27f65c1f37d5dda0f00420e24f827ecc3984e19d841409ae5eabf151",
+      "public_sha256": "d00ff3ae283906f7f0093c2271b6a92e77f2a63edd5f879151fe2f0a15fd70c9",
+      "changes": [
+        "Match R4 figure number and qualified caption wording; numerical plotting code unchanged."
+      ]
+    },
+    {
+      "file": "audit_published_value.py",
+      "candidate_sha256": "c9da0ac81c3c614fdf73a2fd7c10b8173ba43cb11421497334a62380b7a369d1",
+      "public_sha256": "3c398b2423007ad50f304e3979ad5f2632e0c3417b4d1d129dfda51874e6e572",
+      "changes": [
+        "Published comparison uses the documented Table S5 constants and computed arrays, without requiring redistributed paper PDF/screenshots."
+      ]
+    },
+    {
+      "file": "audit_split_membership.py",
+      "candidate_sha256": "cb526f05fe7447b1ebd0ba7970c06dfb05db39dbdc8143ccb9d045f3787f42da",
+      "public_sha256": "a9987f4f535aab4957d739bfe4489e4fd0585b1655b8e42a5c079052191782cc",
+      "changes": [
+        "Create evidence output directory without a bundled result tree."
+      ]
+    },
+    {
+      "file": "audit_allclass_membership.py",
+      "candidate_sha256": "e1b304c2ba49cd9a90a65e6d0aec03382bfb50e86c97691f88240eb16bfae897",
+      "public_sha256": "b316ee489bab9013bf1cc680f2212ce83442aba30cd2a7a26d333b99f832b36d",
+      "changes": [
+        "Create evidence output directory without a bundled result tree."
+      ]
+    },
+    {
+      "file": "audit_environment.py",
+      "candidate_sha256": "06482ee9b48f7a69179dae0da239e527d1424400c25c73ae90b375218c5d3182",
+      "public_sha256": "304df56d588b5d7822e84c8951809a0d3302a37bc96aaa8cf3025aabd7f7187f",
+      "changes": [
+        "Create evidence output directory without a bundled result tree."
+      ]
+    },
+    {
+      "file": "predict_close_cohort.py",
+      "candidate_sha256": "6b97d2f27a8154f1d960dbca772d07ce35a4c5b85aaa128c68aa539402e0efc3",
+      "public_sha256": "05829fc4f10c810af797c1dee43f7a2d98966c9d96d71ba114f6a4038d27d38a",
+      "changes": [
+        "Create nested prediction output directory."
+      ]
+    },
+    {
+      "file": "verify_close_prediction.py",
+      "candidate_sha256": "eff1804206d4756e9cdfac5a807752687f70fe96544812bf1aca73848159fad2",
+      "public_sha256": "3103c2896d3f13069dcae4b47d71b7e1d95dadfcbfbf7898a4afd4663de16710",
+      "changes": [
+        "Candidate source content unchanged apart from text-file line ending serialization."
+      ]
+    },
+    {
+      "file": "replay_single_molecule.py",
+      "candidate_sha256": "7f0601d10264af878e572a7a343e5ba35060ecc5daf415d7b91d3ae4ba371a66",
+      "public_sha256": "37e9eb74552cbda79889758c16ab85ebc1f12aaccef6db3cac61f11defedace2",
+      "changes": [
+        "Create evidence output directory without a bundled result tree."
+      ]
+    },
+    {
+      "file": "historical_adapter.py",
+      "candidate_sha256": "f51342329ee3c8cfe85815783dbcd6b83051e44c5366fab72ad427d403378bbe",
+      "public_sha256": "9af79c08143668ae479ebb76aa62137e00a8eec7fbbec628ba271fc350763fa1",
+      "changes": [
+        "Keep only the 12 exact class/function bodies used by the R4 source-alignment pipeline. Remove unused historical prediction/explanation CLI so older populations and set rules cannot be run as the R4 analysis."
+      ],
+      "retained_AST_bodies_exact": true
+    }
+  ],
+  "new_files": [
+    "fetch_assets.py",
+    "asset_sources.json",
+    "upstream_files_sha256.json",
+    "README.md",
+    "THIRD_PARTY_NOTICES.md",
+    "requirements_plot.txt"
+  ],
+  "hash_definition": "SHA256 of actual file bytes, including line endings; retained adapter scientific bodies additionally checked by AST."
+}

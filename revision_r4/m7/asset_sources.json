@@ -1,0 +1,30 @@
+[
+  {
+    "relative_path": "inputs/k4_2ar_split.parquet",
+    "url": "https://huggingface.co/datasets/klimczakjakubdev/pharmaco-explainer/resolve/fb38e88acd4b486a4ba9df74dccfa701e05d01b1/k4_2ar/k4_2ar_split.parquet",
+    "sha256": "42e27f2ef90e36c636018a300984f1fca09889951483236dba1f17c8dce06db7",
+    "bytes": 531373003,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "relative_path": "inputs/k4_2ar_labels.parquet",
+    "url": "https://huggingface.co/datasets/klimczakjakubdev/pharmaco-explainer/resolve/fb38e88acd4b486a4ba9df74dccfa701e05d01b1/k4_2ar/k4_2ar_labels.parquet",
+    "sha256": "2b8e6cb4bfdaa8c180695d6df405c8dde8c3c25cdeda52481fb03f0ad45114cb",
+    "bytes": 18366664,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "relative_path": "inputs/best_model_gcn_split_close_set.pth",
+    "url": "https://huggingface.co/datasets/klimczakjakubdev/pharmaco-explainer/resolve/fb38e88acd4b486a4ba9df74dccfa701e05d01b1/checkpoints/k4_2ar/best_model_gcn_split_close_set.pth",
+    "sha256": "1548a2942559b3c4705f95b510cc3dba30d23107e7f8d4ef1a76c04ad23b9c4b",
+    "bytes": 2982101,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "relative_path": "upstream_code.zip",
+    "url": "https://codeload.github.com/AdamSulek/pharmaco-explainer/zip/f40599677e52574b86d8e7ccc6dc842471519cbd",
+    "sha256": "5bc4301263666c0d25502c18966e56685921ed914188b8c05a4b43e5db68ba9f",
+    "bytes": 842623,
+    "license": "MIT"
+  }
+]

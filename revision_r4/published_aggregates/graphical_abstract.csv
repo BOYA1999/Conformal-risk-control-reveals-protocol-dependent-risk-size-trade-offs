@@ -1,0 +1,5 @@
+method,retained_nonempty,risk_nonempty,panel,n_tasks,population,alpha,set_family,comparator
+occlusion,0.6399267794786742,0.0912405025886352,eight_without_BPX,8,A,0.1,global_fraction,actual
+ig,0.7827181233455962,0.0910803005796054,eight_without_BPX,8,A,0.1,global_fraction,actual
+saliency,0.7855335997347339,0.087709046809236,eight_without_BPX,8,A,0.1,global_fraction,actual
+gradinput,0.8676473170260539,0.0880435722337159,eight_without_BPX,8,A,0.1,global_fraction,actual

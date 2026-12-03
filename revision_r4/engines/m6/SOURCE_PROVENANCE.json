@@ -1,0 +1,182 @@
+{
+  "scope": "Source-only export of the executed five-split B-XAIC stability workflow. File identities distinguish executed originals from portable path adapters; no original results or weights are included.",
+  "source_run": "Retrospective 210-cell B-XAIC stability analysis; 5 official splits, 7 tasks, 2 architectures, 3 seeds.",
+  "portability": "The original execution paths were replaced in the portable candidate with package-relative input and output roots. Shared scientific function/class definitions are checked below. The fresh same-coordinate replay replaces local stalled-process recovery orchestration.",
+  "files": [
+    {
+      "file": "expected_grid.json",
+      "packaged_sha256": "fba785662896e00f59b469ac1b95a114270772b05d05ddf524d8a3e78c5e744d",
+      "portable_candidate_sha256": "fba785662896e00f59b469ac1b95a114270772b05d05ddf524d8a3e78c5e744d",
+      "copy_identical": true,
+      "executed_source_sha256": "fba785662896e00f59b469ac1b95a114270772b05d05ddf524d8a3e78c5e744d"
+    },
+    {
+      "file": "finalize_pipeline.py",
+      "packaged_sha256": "0cf2fd2f364de6cc9b5bd961c6df5326c1712a669e4f847a2ec16ec970b1b4d2",
+      "portable_candidate_sha256": "0cf2fd2f364de6cc9b5bd961c6df5326c1712a669e4f847a2ec16ec970b1b4d2",
+      "copy_identical": true,
+      "executed_source_sha256": "80a6a8f9e08566453b1f9f4a8272429f85c852ed454816727d2eb00d9650e9be",
+      "shared_function_class_definitions_exact": true,
+      "definitions_changed": [],
+      "shared_definition_names": []
+    },
+    {
+      "file": "follow_analysis.py",
+      "packaged_sha256": "78ee8b0d3a29c44dc02f6b57b564c4f4bc5dde4590ebf66a165fc4a1a02fc6b0",
+      "portable_candidate_sha256": "78ee8b0d3a29c44dc02f6b57b564c4f4bc5dde4590ebf66a165fc4a1a02fc6b0",
+      "copy_identical": true,
+      "executed_source_sha256": "78ee8b0d3a29c44dc02f6b57b564c4f4bc5dde4590ebf66a165fc4a1a02fc6b0",
+      "shared_function_class_definitions_exact": true,
+      "definitions_changed": [],
+      "shared_definition_names": [
+        "summarize",
+        "scan"
+      ]
+    },
+    {
+      "file": "make_stability_figure.py",
+      "packaged_sha256": "38258a2dc321461eb3ba5eadc18f3a5a6d64bbb0ee6e7c796e74783751f347b3",
+      "portable_candidate_sha256": "38258a2dc321461eb3ba5eadc18f3a5a6d64bbb0ee6e7c796e74783751f347b3",
+      "copy_identical": true,
+      "executed_source_sha256": "38258a2dc321461eb3ba5eadc18f3a5a6d64bbb0ee6e7c796e74783751f347b3",
+      "shared_function_class_definitions_exact": true,
+      "definitions_changed": [],
+      "shared_definition_names": []
+    },
+    {
+      "file": "run_parallel.py",
+      "packaged_sha256": "86c9de18963404dc5686a7e5ae7cd94112972073fdf7880a35c052dee8323012",
+      "portable_candidate_sha256": "86c9de18963404dc5686a7e5ae7cd94112972073fdf7880a35c052dee8323012",
+      "copy_identical": true,
+      "executed_source_sha256": "dfc1935dcef4a5706c3e73d8e30bd1e0bca42e12435fbab55ff970cef76587bf",
+      "shared_function_class_definitions_exact": true,
+      "definitions_changed": [],
+      "shared_definition_names": []
+    },
+    {
+      "file": "run_training_grid.py",
+      "packaged_sha256": "4987c9b0bb625e2bf7778053b64082d2c6a6779244fe90148f115a096e3bc5d5",
+      "portable_candidate_sha256": "4987c9b0bb625e2bf7778053b64082d2c6a6779244fe90148f115a096e3bc5d5",
+      "copy_identical": true,
+      "executed_source_sha256": "4c665f9e6c4394d14752bea5026e813cb7c7a8f31fcf1039c1ee5769e9d42364",
+      "shared_function_class_definitions_exact": true,
+      "definitions_changed": [],
+      "shared_definition_names": [
+        "write",
+        "prepare",
+        "partitions",
+        "evaluate",
+        "train",
+        "run_cell"
+      ]
+    },
+    {
+      "file": "run_worker.py",
+      "packaged_sha256": "550dfffdd3e9648e88a07c7a05dbbb0cd893b0fb018acc81049401762d20eef4",
+      "portable_candidate_sha256": "550dfffdd3e9648e88a07c7a05dbbb0cd893b0fb018acc81049401762d20eef4",
+      "copy_identical": true,
+      "executed_source_sha256": "550dfffdd3e9648e88a07c7a05dbbb0cd893b0fb018acc81049401762d20eef4",
+      "shared_function_class_definitions_exact": true,
+      "definitions_changed": [],
+      "shared_definition_names": [
+        "write_routed"
+      ]
+    },
+    {
+      "file": "source/audit_calibration_tolerance.py",
+      "packaged_sha256": "03aaed46ca3647318b37203599caf32df028723a8f6826950c53de0445769741",
+      "portable_candidate_sha256": "03aaed46ca3647318b37203599caf32df028723a8f6826950c53de0445769741",
+      "copy_identical": true,
+      "executed_source_sha256": "03aaed46ca3647318b37203599caf32df028723a8f6826950c53de0445769741",
+      "shared_function_class_definitions_exact": true,
+      "definitions_changed": [],
+      "shared_definition_names": []
+    },
+    {
+      "file": "source/run_analysis.py",
+      "packaged_sha256": "82229822ef9f4ced4d4a5842d2c902d1633fe98c66ae7e24137011e8fa887b40",
+      "portable_candidate_sha256": "82229822ef9f4ced4d4a5842d2c902d1633fe98c66ae7e24137011e8fa887b40",
+      "copy_identical": true,
+      "executed_source_sha256": "82229822ef9f4ced4d4a5842d2c902d1633fe98c66ae7e24137011e8fa887b40",
+      "shared_function_class_definitions_exact": true,
+      "definitions_changed": [],
+      "shared_definition_names": [
+        "counts_for",
+        "atom_metrics",
+        "random_scores",
+        "partition",
+        "build_method",
+        "losses",
+        "calibrate",
+        "mean_or_nan",
+        "summarize_at",
+        "area",
+        "run_cell",
+        "aggregate",
+        "plot_figures",
+        "selfcheck"
+      ]
+    },
+    {
+      "file": "source/score_fixed_positive.py",
+      "packaged_sha256": "3bcc3d98245190b6f4e979146569a49a34b45919b4799959e39d3cad53f6d04e",
+      "portable_candidate_sha256": "3bcc3d98245190b6f4e979146569a49a34b45919b4799959e39d3cad53f6d04e",
+      "copy_identical": true,
+      "executed_source_sha256": "cd52a9beed345872dad94e5f8018308f2f20e923b43a1c503e6bb27e4f18c25d",
+      "shared_function_class_definitions_exact": true,
+      "definitions_changed": [],
+      "shared_definition_names": [
+        "GraphClassifier",
+        "sha",
+        "write_json",
+        "bxaic_data",
+        "google_data",
+        "bare",
+        "occlusion_batches",
+        "score",
+        "load_model",
+        "representative",
+        "preflight",
+        "run"
+      ]
+    },
+    {
+      "file": "summarize_for_manuscript.py",
+      "packaged_sha256": "2216bd696700ba478076c00ffd6ab63f91f9c1aeb88ea846632a29604fc1f035",
+      "portable_candidate_sha256": "08b9a8e783e50097cb3fa916cb8e43804b49820c48a316e046e1a98eaf881f9b",
+      "copy_identical": false,
+      "executed_source_sha256": "08b9a8e783e50097cb3fa916cb8e43804b49820c48a316e046e1a98eaf881f9b",
+      "shared_function_class_definitions_exact": true,
+      "definitions_changed": [],
+      "public_adapter": "If a recomputed full primary table is absent, use the bundled aggregate B-XAIC policy reference. Record the source explicitly; all statistics and numerical formulas are unchanged.",
+      "shared_definition_names": []
+    },
+    {
+      "file": "verify_complete_grid.py",
+      "packaged_sha256": "8c998e5bae8d9a67bddf46dc0a233eb6657592d0fec9a5b16ee941ecfdc27a0f",
+      "portable_candidate_sha256": "8c998e5bae8d9a67bddf46dc0a233eb6657592d0fec9a5b16ee941ecfdc27a0f",
+      "copy_identical": true,
+      "executed_source_sha256": "1f7f81f48251c21478cbe4f4221eca8653b14ddb772a69ad20078e68a4dd6abe",
+      "shared_function_class_definitions_exact": true,
+      "definitions_changed": [],
+      "shared_definition_names": []
+    },
+    {
+      "file": "verify_inputs.py",
+      "packaged_sha256": "de491a4aa821d07240e44c23350ed67aabd36a4550404a576f8d25dbb1d33161",
+      "portable_candidate_sha256": "de491a4aa821d07240e44c23350ed67aabd36a4550404a576f8d25dbb1d33161",
+      "copy_identical": true,
+      "executed_source_sha256": "de491a4aa821d07240e44c23350ed67aabd36a4550404a576f8d25dbb1d33161",
+      "shared_function_class_definitions_exact": true,
+      "definitions_changed": [],
+      "shared_definition_names": []
+    },
+    {
+      "file": "verify_training_repeat.py",
+      "packaged_sha256": "9bf9db6dc1084c5d4b717587de06eb9d9203da912872f848587571723998a86f",
+      "portable_candidate_sha256": "9bf9db6dc1084c5d4b717587de06eb9d9203da912872f848587571723998a86f",
+      "copy_identical": true,
+      "shared_definition_names": []
+    }
+  ]
+}
