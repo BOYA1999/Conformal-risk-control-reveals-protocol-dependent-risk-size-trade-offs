@@ -1,0 +1,247 @@
+{
+  "status": "PASS",
+  "validation_scope": "Actual local archive extraction, all recorded score-cache policy/set/metric recomputation, regenerated aggregate tables and Figure S3, original-input identity audit and one recorded-model rescore. New training was not performed.",
+  "archive": {
+    "name": "m6_artifacts.zip",
+    "bytes": 1302528893,
+    "sha256": "ae47d87e8277f65b4bfd647a413183bdf4c032aaf0f1e0c521ce05398a2dd39d",
+    "member_count": 2168,
+    "manifest_sha256": "007565db14baafeaa05a2e010be459e459310845421e3ecad7245aec6f7407a6"
+  },
+  "replay_entry_sha256": "12654b8a114e0fe1caea30f85020e080c69c450a105a7b8816c8ff2858cd598d",
+  "archive_member_verification": {
+    "status": "PASS",
+    "files": 2167,
+    "checkpoints": 210,
+    "score_caches": 210,
+    "manifest_sha256": "007565db14baafeaa05a2e010be459e459310845421e3ecad7245aec6f7407a6"
+  },
+  "cache_analysis": {
+    "cells": 210,
+    "csv_tables_compared": 1050,
+    "csv_tables_byte_identical": 1050,
+    "csv_comparison_atol": 1e-12,
+    "csv_comparison_rtol": 1e-12,
+    "test_set_and_metric_arrays_bitwise_equal": 74760,
+    "methods": [
+      "ig",
+      "gradinput",
+      "saliency",
+      "occlusion",
+      "random",
+      "reference_first"
+    ],
+    "set_families": [
+      "global_fraction",
+      "minmax",
+      "cumulative_mass",
+      "global_exact_ties"
+    ],
+    "populations": [
+      "A",
+      "B"
+    ],
+    "operating_rows": 70560,
+    "policy_path_rows": 42000
+  },
+  "source_identity": {
+    "status": "PASS",
+    "training_cells": 210,
+    "partition_checks": 420,
+    "metadata_arrays_exact": 1680,
+    "all_four_methods_and_logits_finite_complete": true,
+    "checkpoint_and_score_hashes_verified": 420,
+    "scope": "every fresh training cell cache checked against original official CSV partitions and byte-verified SDF-derived graph/reference cache; does not establish training determinism for un-repeated cells"
+  },
+  "aggregate_comparison": {
+    "csv_tables": 24,
+    "csv_tables_byte_identical": 24,
+    "tables": [
+      {
+        "file": "FigureS3_plot_data.csv",
+        "rows": 40,
+        "numerical_match": true,
+        "bytes_equal": true
+      },
+      {
+        "file": "frozen_vs_fresh_split0_cells.csv",
+        "rows": 252,
+        "numerical_match": true,
+        "bytes_equal": true
+      },
+      {
+        "file": "frozen_vs_fresh_split0_panels.csv",
+        "rows": 12,
+        "numerical_match": true,
+        "bytes_equal": true
+      },
+      {
+        "file": "frozen_vs_fresh_split0_task.csv",
+        "rows": 42,
+        "numerical_match": true,
+        "bytes_equal": true
+      },
+      {
+        "file": "full_grid_cache_identity.csv",
+        "rows": 420,
+        "numerical_match": true,
+        "bytes_equal": true
+      },
+      {
+        "file": "predictor_margin_precision_audit.csv",
+        "rows": 420,
+        "numerical_match": true,
+        "bytes_equal": true
+      },
+      {
+        "file": "predictor_metrics_margin.csv",
+        "rows": 420,
+        "numerical_match": true,
+        "bytes_equal": true
+      },
+      {
+        "file": "stability_architecture_panels.csv",
+        "rows": 24,
+        "numerical_match": true,
+        "bytes_equal": true
+      },
+      {
+        "file": "stability_architecture_split_seed_points.csv",
+        "rows": 360,
+        "numerical_match": true,
+        "bytes_equal": true
+      },
+      {
+        "file": "stability_backbone_paired_differences.csv",
+        "rows": 180,
+        "numerical_match": true,
+        "bytes_equal": true
+      },
+      {
+        "file": "stability_cell_points.csv",
+        "rows": 1260,
+        "numerical_match": true,
+        "bytes_equal": true
+      },
+      {
+        "file": "stability_five_split_points.csv",
+        "rows": 60,
+        "numerical_match": true,
+        "bytes_equal": true
+      },
+      {
+        "file": "stability_five_split_ranges.csv",
+        "rows": 12,
+        "numerical_match": true,
+        "bytes_equal": true
+      },
+      {
+        "file": "stability_panel_summary.csv",
+        "rows": 14,
+        "numerical_match": true,
+        "bytes_equal": true
+      },
+      {
+        "file": "stability_panels_by_split.csv",
+        "rows": 60,
+        "numerical_match": true,
+        "bytes_equal": true
+      },
+      {
+        "file": "stability_seed_panels.csv",
+        "rows": 36,
+        "numerical_match": true,
+        "bytes_equal": true
+      },
+      {
+        "file": "stability_seed_summary.csv",
+        "rows": 18,
+        "numerical_match": true,
+        "bytes_equal": true
+      },
+      {
+        "file": "stability_split_seed_panels.csv",
+        "rows": 180,
+        "numerical_match": true,
+        "bytes_equal": true
+      },
+      {
+        "file": "stability_split_summary.csv",
+        "rows": 30,
+        "numerical_match": true,
+        "bytes_equal": true
+      },
+      {
+        "file": "stability_task_architecture_summary.csv",
+        "rows": 84,
+        "numerical_match": true,
+        "bytes_equal": true
+      },
+      {
+        "file": "stability_task_by_split.csv",
+        "rows": 210,
+        "numerical_match": true,
+        "bytes_equal": true
+      },
+      {
+        "file": "stability_task_summary.csv",
+        "rows": 42,
+        "numerical_match": true,
+        "bytes_equal": true
+      },
+      {
+        "file": "stability_test_risk_exceedance.csv",
+        "rows": 4,
+        "numerical_match": true,
+        "bytes_equal": true
+      },
+      {
+        "file": "stability_within_split_by_backbone.csv",
+        "rows": 120,
+        "numerical_match": true,
+        "bytes_equal": true
+      }
+    ],
+    "figure": "FigureS3_training_stability"
+  },
+  "weight_rescore": {
+    "status": "PASS",
+    "cells": 1,
+    "checks": [
+      {
+        "cell": "split3__bxaic__rings-max__gin__seed123",
+        "arrays_exact": {
+          "calibration_ig": true,
+          "calibration_gradinput": true,
+          "calibration_saliency": true,
+          "calibration_occlusion": true,
+          "calibration_source_ids": true,
+          "calibration_labels": true,
+          "calibration_offsets": true,
+          "calibration_rationale": true,
+          "calibration_logits": true,
+          "test_ig": true,
+          "test_gradinput": true,
+          "test_saliency": true,
+          "test_occlusion": true,
+          "test_source_ids": true,
+          "test_labels": true,
+          "test_offsets": true,
+          "test_rationale": true,
+          "test_logits": true
+        },
+        "cache_bytes_equal": true
+      }
+    ],
+    "torch": "2.11.0+cu128",
+    "cuda_device": "NVIDIA GeForce RTX 5070",
+    "new_training": false
+  },
+  "new_training_cells": 0,
+  "download_roundtrip": "handled by the release-level verification record",
+  "commands": [
+    "python revision_r4/replay_m6_recorded.py verify",
+    "python revision_r4/replay_m6_recorded.py analyze",
+    "python revision_r4/replay_m6_recorded.py rescore --cells split3__bxaic__rings-max__gin__seed123"
+  ]
+}

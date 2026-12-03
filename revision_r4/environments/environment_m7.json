@@ -1,0 +1,277 @@
+{
+  "scope": "Installed dependency closure of the listed direct scientific dependencies. Dependencies are selected using the current interpreter's PEP 508 markers and requested extras.",
+  "kind": "m7",
+  "python": "3.12.0",
+  "implementation": "CPython",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "architecture": "AMD64",
+  "torch": "2.11.0+cpu",
+  "torch_cuda_runtime": null,
+  "cuda_available": false,
+  "device": "CPU",
+  "same_environment_scientific_execution_tested": true,
+  "fresh_installation_from_this_lock_tested": false,
+  "top_level_requirements": [
+    {
+      "requirement": "torch==2.11.0+cpu",
+      "installed": "2.11.0+cpu",
+      "matches": true
+    },
+    {
+      "requirement": "torch-geometric==2.5.0",
+      "installed": "2.5.0",
+      "matches": true
+    },
+    {
+      "requirement": "numpy==1.26.4",
+      "installed": "1.26.4",
+      "matches": true
+    },
+    {
+      "requirement": "pandas==2.3.3",
+      "installed": "2.3.3",
+      "matches": true
+    },
+    {
+      "requirement": "pyarrow==17.0.0",
+      "installed": "17.0.0",
+      "matches": true
+    },
+    {
+      "requirement": "scipy==1.17.1",
+      "installed": "1.17.1",
+      "matches": true
+    },
+    {
+      "requirement": "scikit-learn==1.8.0",
+      "installed": "1.8.0",
+      "matches": true
+    },
+    {
+      "requirement": "rdkit==2026.3.3",
+      "installed": "2026.3.3",
+      "matches": true
+    }
+  ],
+  "distribution_count": 42,
+  "missing_distributions": [],
+  "version_requirement_mismatches": [],
+  "dependency_edges": [
+    {
+      "from": "torch",
+      "requirement": "filelock"
+    },
+    {
+      "from": "torch",
+      "requirement": "typing-extensions>=4.10.0"
+    },
+    {
+      "from": "torch",
+      "requirement": "setuptools<82"
+    },
+    {
+      "from": "torch",
+      "requirement": "sympy>=1.13.3"
+    },
+    {
+      "from": "torch",
+      "requirement": "networkx>=2.5.1"
+    },
+    {
+      "from": "torch",
+      "requirement": "jinja2"
+    },
+    {
+      "from": "torch",
+      "requirement": "fsspec>=0.8.5"
+    },
+    {
+      "from": "torch-geometric",
+      "requirement": "tqdm"
+    },
+    {
+      "from": "torch-geometric",
+      "requirement": "numpy"
+    },
+    {
+      "from": "torch-geometric",
+      "requirement": "scipy"
+    },
+    {
+      "from": "torch-geometric",
+      "requirement": "fsspec"
+    },
+    {
+      "from": "torch-geometric",
+      "requirement": "jinja2"
+    },
+    {
+      "from": "torch-geometric",
+      "requirement": "aiohttp"
+    },
+    {
+      "from": "torch-geometric",
+      "requirement": "requests"
+    },
+    {
+      "from": "torch-geometric",
+      "requirement": "pyparsing"
+    },
+    {
+      "from": "torch-geometric",
+      "requirement": "scikit-learn"
+    },
+    {
+      "from": "torch-geometric",
+      "requirement": "psutil>=5.8.0"
+    },
+    {
+      "from": "pandas",
+      "requirement": "numpy>=1.26.0; python_version >= \"3.12\""
+    },
+    {
+      "from": "pandas",
+      "requirement": "python-dateutil>=2.8.2"
+    },
+    {
+      "from": "pandas",
+      "requirement": "pytz>=2020.1"
+    },
+    {
+      "from": "pandas",
+      "requirement": "tzdata>=2022.7"
+    },
+    {
+      "from": "pyarrow",
+      "requirement": "numpy>=1.16.6"
+    },
+    {
+      "from": "scipy",
+      "requirement": "numpy<2.7,>=1.26.4"
+    },
+    {
+      "from": "scikit-learn",
+      "requirement": "numpy>=1.24.1"
+    },
+    {
+      "from": "scikit-learn",
+      "requirement": "scipy>=1.10.0"
+    },
+    {
+      "from": "scikit-learn",
+      "requirement": "joblib>=1.3.0"
+    },
+    {
+      "from": "scikit-learn",
+      "requirement": "threadpoolctl>=3.2.0"
+    },
+    {
+      "from": "rdkit",
+      "requirement": "numpy"
+    },
+    {
+      "from": "rdkit",
+      "requirement": "Pillow"
+    },
+    {
+      "from": "sympy",
+      "requirement": "mpmath<1.4,>=1.1.0"
+    },
+    {
+      "from": "jinja2",
+      "requirement": "MarkupSafe>=2.0"
+    },
+    {
+      "from": "tqdm",
+      "requirement": "colorama; platform_system == \"Windows\""
+    },
+    {
+      "from": "aiohttp",
+      "requirement": "aiohappyeyeballs>=2.5.0"
+    },
+    {
+      "from": "aiohttp",
+      "requirement": "aiosignal>=1.4.0"
+    },
+    {
+      "from": "aiohttp",
+      "requirement": "attrs>=17.3.0"
+    },
+    {
+      "from": "aiohttp",
+      "requirement": "frozenlist>=1.1.1"
+    },
+    {
+      "from": "aiohttp",
+      "requirement": "multidict<7.0,>=4.5"
+    },
+    {
+      "from": "aiohttp",
+      "requirement": "propcache>=0.2.0"
+    },
+    {
+      "from": "aiohttp",
+      "requirement": "typing_extensions>=4.4; python_version < \"3.13\""
+    },
+    {
+      "from": "aiohttp",
+      "requirement": "yarl<2.0,>=1.17.0"
+    },
+    {
+      "from": "requests",
+      "requirement": "charset_normalizer<4,>=2"
+    },
+    {
+      "from": "requests",
+      "requirement": "idna<4,>=2.5"
+    },
+    {
+      "from": "requests",
+      "requirement": "urllib3<3,>=1.26"
+    },
+    {
+      "from": "requests",
+      "requirement": "certifi>=2023.5.7"
+    },
+    {
+      "from": "python-dateutil",
+      "requirement": "six>=1.5"
+    },
+    {
+      "from": "joblib",
+      "requirement": "cloudpickle>=3.0"
+    },
+    {
+      "from": "aiosignal",
+      "requirement": "frozenlist>=1.1.0"
+    },
+    {
+      "from": "aiosignal",
+      "requirement": "typing-extensions>=4.2; python_version < \"3.13\""
+    },
+    {
+      "from": "yarl",
+      "requirement": "idna>=2.0"
+    },
+    {
+      "from": "yarl",
+      "requirement": "multidict>=4.0"
+    },
+    {
+      "from": "yarl",
+      "requirement": "propcache>=0.2.1"
+    }
+  ],
+  "binary_dependency_resolution": {
+    "status": "PASS",
+    "validation_date": "2026-12-03",
+    "operation": "pip install --dry-run --ignore-installed --only-binary=:all:",
+    "pip_version": "23.2.1",
+    "requirements_lock_sha256": "1857a8b6b90630ebb10325547e63cc0b3dd5a9b2ac226772fb39b49e935435a6",
+    "resolved_distributions": 42,
+    "all_lock_versions_exact": true,
+    "installation_performed": false,
+    "fresh_environment_execution_tested": false,
+    "scope": "Dependency constraints and binary candidate availability were resolved by pip. This check performs no installation or scientific execution."
+  }
+}

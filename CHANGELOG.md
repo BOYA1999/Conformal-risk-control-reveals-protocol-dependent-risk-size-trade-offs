@@ -1,5 +1,9 @@
 # Changelog
 
+## Complete scientific assets — 2026-12-03
+
+Added the tagged original model files, recorded primary and 210-model scores, complete numerical tables, source-aligned pharmacophore assets and permitted input mirrors. Added file-by-file download verification, score restoration, full recorded-result replay and exact environment dependency closures. See revision_r4/COMPLETE_REPRODUCTION.md.
+
 ## Revised manuscript code — 2026-12-03
 
 Added the fixed-positive, complete-partition comparison, five-split B-XAIC training and source-aligned pharmacophore analysis in [revision_r4](revision_r4/README.md). The public aggregate check reconstructs the revised budget and stability results. The original 66 checkpoint files are a separate dependency.

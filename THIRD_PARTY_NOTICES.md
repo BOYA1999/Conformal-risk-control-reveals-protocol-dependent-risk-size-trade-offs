@@ -15,4 +15,6 @@ Datasets, pretrained models, and external software are not relicensed here. In p
 - The Pharmaco-Explainer code repository is MIT at commit `f40599677e52574b86d8e7ccc6dc842471519cbd`. Its source tree and source code are not bundled; the pharmacophore adapter scripts in this repository are repository-authored.
 - The K4_2ar tables and released checkpoint come from `klimczakjakubdev/pharmaco-explainer` at commit `fb38e88acd4b486a4ba9df74dccfa701e05d01b1`, whose dataset card declares CC BY 4.0. Raw tables, structures, labels, molecule identifiers, predictions, atom outputs, and the checkpoint are not bundled. Released aggregate summaries retain attribution and are outside the root MIT scope.
 
-No third-party repository snapshot, raw molecular table, or model weight is included in this release.
+The September source snapshot contains no third-party repository snapshot, raw molecular table, or model weight.
+
+The December tagged release supplies unmodified B-XAIC inputs with their CC BY-SA 4.0 notice, the official K4_2ar tables/checkpoint with CC BY 4.0 attribution, and its pinned MIT source tree. Graph Attribution original structures, labels and masks are fetched directly from the fixed upstream commit. The primary numeric-score archives reconstruct those arrays from the fetched inputs. Author-trained checkpoints and generated evaluation records are provided for the described scientific reproduction with source-specific terms and attribution retained. See revision_r4/COMPLETE_REPRODUCTION.md and the notices embedded in the input archives.

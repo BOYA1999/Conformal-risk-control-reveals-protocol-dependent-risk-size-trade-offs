@@ -2,9 +2,15 @@
 
 ## December 2026 manuscript revision
 
-The current release of the reproduction code is in [revision_r4](revision_r4/README.md) for *Comparing atom-level explanations of molecular graph neural networks at a common missed-reference risk target*. It covers fixed-positive scoring on the original 66 models, calibration and analysis on the complete partitions, five-split B-XAIC training, and the pharmacophore case. The linked instructions distinguish public aggregate checks from runs that require external data or the original frozen weights.
+The revised analysis is available with its code, original 66 model weights, 210 training checkpoints, recorded scores, numerical tables and data-acquisition routes in the [complete reproducibility release](revision_r4/COMPLETE_REPRODUCTION.md). Its fixed tag is rechem-r4-reproducibility-20261203. The six release assets have per-archive and per-file SHA-256 manifests.
 
-From a clean checkout, run `python -B revision_r4/verify_public.py` to reproduce the reported eight-task budgets, the split-0 IG stability comparison, and the PharmacoScore comparison from the included aggregate tables. The check uses the Python standard library. Cite a commit permalink when reporting a reproduction.
+~~~sh
+python revision_r4/fetch_artifacts.py
+python revision_r4/fetch_inputs.py --scope primary
+python revision_r4/replay_primary_recorded.py analyze
+~~~
+
+Use the [installation and module instructions](revision_r4/COMPLETE_REPRODUCTION.md) for the exact environments, M6 training-stability replay, M7 pharmacophore replay and model re-evaluation. The lightweight command `python -B revision_r4/verify_public.py` verifies the code snapshot and selected aggregate calculations without downloading the scientific assets.
 
 ## September 2026 analysis archive
 

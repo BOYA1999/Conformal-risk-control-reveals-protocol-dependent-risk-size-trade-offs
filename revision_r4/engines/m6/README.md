@@ -2,7 +2,7 @@
 
 This module reproduces the separate stability experiment: five official B-XAIC split columns 脳 seven tasks 脳 GIN/GCN 脳 seeds 42, 123 and 2026, giving 210 **newly trained** models. Fresh split 0 models do not replace the original 42 B-XAIC models in the primary 66-model analysis.
 
-This source export contains code, the 210-cell configuration, and a 252-row aggregate frozen-policy reference. It does not contain raw molecules, atom scores, trained weights, machine-monitoring utilities or private reviewer material. `SOURCE_PROVENANCE.json` records executed-source and portable-source hashes. The scoring and analysis snapshots in `source/` are intentionally retained together; replacing them with another version changes the executed specification.
+This directory contains code, the 210-cell configuration, and a 252-row aggregate frozen-policy reference. The [tagged scientific release](../../COMPLETE_REPRODUCTION.md) additionally supplies all 210 recorded model checkpoints, complete score caches, numerical results and the original B-XAIC inputs. `SOURCE_PROVENANCE.json` records executed-source and portable-source hashes. The scoring and analysis snapshots in `source/` are intentionally retained together; replacing them with another version changes the executed specification.
 
 ## Inputs and environment
 
@@ -48,3 +48,23 @@ The fresh-versus-frozen split-0 comparison first uses `rebuild/analysis/operatin
 Every method is independently calibrated on nonempty-reference calibration molecules using the fixed-positive target, integer global-fraction family and alpha 0.10 for the stability summary. Sets are produced for the complete test partition. Report nonempty test risks alongside budgets; the target does not force each test estimate to equal 0.10. Split/seed/backbone ranges are descriptive because source molecules and official splits overlap. Same-environment representative replay is separate from variability across newly trained models and from cross-hardware reproducibility.
 
 The source-synchronization checks verify paths, inputs and representative calculations. They do not constitute another full 210-model training run.
+
+
+## Replaying the recorded experiment
+
+The release attachment m6_artifacts.zip supplies the 210 fitted checkpoints, full calibration/test scores and reference arrays, each cell's complete analysis tables, and the recorded Figure S3 sources. Extract it at revision_r4 so that recorded/m6/manifest.json exists. The archive README states the B-XAIC attribution and source terms.
+
+From the repository root, use the following commands.
+
+    python revision_r4/replay_m6_recorded.py verify
+    python revision_r4/replay_m6_recorded.py tables
+    python revision_r4/replay_m6_recorded.py analyze
+
+Verification checks all payload hashes and every checkpoint/cache link. Tables reconstructs 23 summary and predictor tables and Figure S3 from the archived per-cell operating points and score-cache logits. Analyze recalculates all calibrated policies, risk curves, atom metrics and saved test sets from the 210 score caches, compares their tables and arrays with the recorded outputs, and then rebuilds the summaries. These commands write new outputs under revision_r4/rebuild/m6_recorded.
+
+To regenerate scores directly from the recorded weights, first acquire the fixed B-XAIC inputs, then run the rescore stage. A cell selection supports a shorter execution.
+
+    python revision_r4/fetch_inputs.py --scope bxaic
+    python revision_r4/replay_m6_recorded.py rescore --cells split3__bxaic__rings-max__gin__seed123
+
+Omit --cells to rescore all 210 models. This stage rebuilds the graph cache from the official SDF atom order, loads the recorded state dictionaries, and checks all 18 output arrays for each model. It records the actual equality result in rescore_comparison.json. Exact floating-point equality is assessed in the environment used for that run. Fresh model training remains available through m6-all.

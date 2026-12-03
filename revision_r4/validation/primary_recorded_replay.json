@@ -1,0 +1,1802 @@
+{
+  "status": "PASS",
+  "cells": 66,
+  "tables": [
+    {
+      "table": "analysis/atom_metrics_all.csv",
+      "rows": 2376,
+      "exact": true
+    },
+    {
+      "table": "analysis/atom_metrics_task.csv",
+      "rows": 396,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gcn__seed123/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gcn__seed123/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gcn__seed123/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gcn__seed123/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gcn__seed123/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gcn__seed2026/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gcn__seed2026/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gcn__seed2026/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gcn__seed2026/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gcn__seed2026/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gcn__seed42/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gcn__seed42/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gcn__seed42/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gcn__seed42/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gcn__seed42/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gin__seed123/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gin__seed123/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gin__seed123/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gin__seed123/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gin__seed123/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gin__seed2026/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gin__seed2026/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gin__seed2026/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gin__seed2026/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gin__seed2026/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gin__seed42/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gin__seed42/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gin__seed42/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gin__seed42/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__B__gin__seed42/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gcn__seed123/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gcn__seed123/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gcn__seed123/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gcn__seed123/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gcn__seed123/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gcn__seed2026/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gcn__seed2026/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gcn__seed2026/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gcn__seed2026/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gcn__seed2026/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gcn__seed42/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gcn__seed42/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gcn__seed42/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gcn__seed42/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gcn__seed42/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gin__seed123/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gin__seed123/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gin__seed123/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gin__seed123/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gin__seed123/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gin__seed2026/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gin__seed2026/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gin__seed2026/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gin__seed2026/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gin__seed2026/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gin__seed42/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gin__seed42/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gin__seed42/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gin__seed42/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__indole__gin__seed42/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gcn__seed123/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gcn__seed123/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gcn__seed123/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gcn__seed123/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gcn__seed123/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gcn__seed2026/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gcn__seed2026/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gcn__seed2026/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gcn__seed2026/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gcn__seed2026/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gcn__seed42/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gcn__seed42/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gcn__seed42/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gcn__seed42/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gcn__seed42/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gin__seed123/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gin__seed123/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gin__seed123/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gin__seed123/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gin__seed123/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gin__seed2026/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gin__seed2026/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gin__seed2026/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gin__seed2026/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gin__seed2026/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gin__seed42/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gin__seed42/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gin__seed42/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gin__seed42/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__P__gin__seed42/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gcn__seed123/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gcn__seed123/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gcn__seed123/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gcn__seed123/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gcn__seed123/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gcn__seed2026/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gcn__seed2026/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gcn__seed2026/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gcn__seed2026/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gcn__seed2026/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gcn__seed42/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gcn__seed42/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gcn__seed42/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gcn__seed42/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gcn__seed42/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gin__seed123/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gin__seed123/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gin__seed123/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gin__seed123/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gin__seed123/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gin__seed2026/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gin__seed2026/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gin__seed2026/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gin__seed2026/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gin__seed2026/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gin__seed42/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gin__seed42/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gin__seed42/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gin__seed42/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__PAINS__gin__seed42/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gcn__seed123/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gcn__seed123/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gcn__seed123/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gcn__seed123/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gcn__seed123/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gcn__seed2026/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gcn__seed2026/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gcn__seed2026/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gcn__seed2026/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gcn__seed2026/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gcn__seed42/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gcn__seed42/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gcn__seed42/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gcn__seed42/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gcn__seed42/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gin__seed123/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gin__seed123/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gin__seed123/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gin__seed123/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gin__seed123/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gin__seed2026/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gin__seed2026/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gin__seed2026/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gin__seed2026/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gin__seed2026/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gin__seed42/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gin__seed42/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gin__seed42/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gin__seed42/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-count__gin__seed42/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gcn__seed123/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gcn__seed123/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gcn__seed123/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gcn__seed123/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gcn__seed123/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gcn__seed2026/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gcn__seed2026/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gcn__seed2026/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gcn__seed2026/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gcn__seed2026/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gcn__seed42/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gcn__seed42/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gcn__seed42/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gcn__seed42/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gcn__seed42/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gin__seed123/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gin__seed123/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gin__seed123/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gin__seed123/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gin__seed123/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gin__seed2026/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gin__seed2026/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gin__seed2026/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gin__seed2026/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gin__seed2026/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gin__seed42/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gin__seed42/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gin__seed42/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gin__seed42/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__rings-max__gin__seed42/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gcn__seed123/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gcn__seed123/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gcn__seed123/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gcn__seed123/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gcn__seed123/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gcn__seed2026/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gcn__seed2026/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gcn__seed2026/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gcn__seed2026/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gcn__seed2026/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gcn__seed42/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gcn__seed42/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gcn__seed42/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gcn__seed42/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gcn__seed42/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gin__seed123/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gin__seed123/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gin__seed123/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gin__seed123/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gin__seed123/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gin__seed2026/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gin__seed2026/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gin__seed2026/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gin__seed2026/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gin__seed2026/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gin__seed42/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gin__seed42/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gin__seed42/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gin__seed42/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/bxaic__X__gin__seed42/strata.csv",
+      "rows": 432,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gcn__seed123/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gcn__seed123/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gcn__seed123/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gcn__seed123/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gcn__seed123/strata.csv",
+      "rows": 384,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gcn__seed2026/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gcn__seed2026/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gcn__seed2026/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gcn__seed2026/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gcn__seed2026/strata.csv",
+      "rows": 384,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gcn__seed42/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gcn__seed42/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gcn__seed42/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gcn__seed42/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gcn__seed42/strata.csv",
+      "rows": 384,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gin__seed123/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gin__seed123/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gin__seed123/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gin__seed123/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gin__seed123/strata.csv",
+      "rows": 384,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gin__seed2026/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gin__seed2026/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gin__seed2026/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gin__seed2026/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gin__seed2026/strata.csv",
+      "rows": 384,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gin__seed42/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gin__seed42/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gin__seed42/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gin__seed42/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__benzene__gin__seed42/strata.csv",
+      "rows": 384,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gcn__seed123/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gcn__seed123/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gcn__seed123/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gcn__seed123/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gcn__seed123/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gcn__seed2026/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gcn__seed2026/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gcn__seed2026/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gcn__seed2026/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gcn__seed2026/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gcn__seed42/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gcn__seed42/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gcn__seed42/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gcn__seed42/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gcn__seed42/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gin__seed123/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gin__seed123/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gin__seed123/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gin__seed123/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gin__seed123/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gin__seed2026/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gin__seed2026/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gin__seed2026/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gin__seed2026/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gin__seed2026/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gin__seed42/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gin__seed42/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gin__seed42/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gin__seed42/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic10__gin__seed42/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gcn__seed123/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gcn__seed123/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gcn__seed123/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gcn__seed123/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gcn__seed123/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gcn__seed2026/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gcn__seed2026/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gcn__seed2026/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gcn__seed2026/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gcn__seed2026/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gcn__seed42/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gcn__seed42/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gcn__seed42/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gcn__seed42/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gcn__seed42/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gin__seed123/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gin__seed123/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gin__seed123/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gin__seed123/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gin__seed123/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gin__seed2026/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gin__seed2026/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gin__seed2026/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gin__seed2026/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gin__seed2026/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gin__seed42/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gin__seed42/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gin__seed42/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gin__seed42/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic7__gin__seed42/strata.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gcn__seed123/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gcn__seed123/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gcn__seed123/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gcn__seed123/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gcn__seed123/strata.csv",
+      "rows": 384,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gcn__seed2026/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gcn__seed2026/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gcn__seed2026/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gcn__seed2026/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gcn__seed2026/strata.csv",
+      "rows": 384,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gcn__seed42/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gcn__seed42/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gcn__seed42/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gcn__seed42/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gcn__seed42/strata.csv",
+      "rows": 384,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gin__seed123/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gin__seed123/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gin__seed123/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gin__seed123/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gin__seed123/strata.csv",
+      "rows": 384,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gin__seed2026/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gin__seed2026/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gin__seed2026/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gin__seed2026/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gin__seed2026/strata.csv",
+      "rows": 384,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gin__seed42/atom_metrics.csv",
+      "rows": 36,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gin__seed42/curves.csv",
+      "rows": 2424,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gin__seed42/operating_points.csv",
+      "rows": 336,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gin__seed42/policy_path.csv",
+      "rows": 200,
+      "exact": true
+    },
+    {
+      "table": "analysis/cells/google__logic8__gin__seed42/strata.csv",
+      "rows": 384,
+      "exact": true
+    },
+    {
+      "table": "analysis/corrected_vs_naive_all.csv",
+      "rows": 9504,
+      "exact": true
+    },
+    {
+      "table": "analysis/corrected_vs_naive_summary.csv",
+      "rows": 288,
+      "exact": true
+    },
+    {
+      "table": "analysis/curves_all.csv",
+      "rows": 159984,
+      "exact": true
+    },
+    {
+      "table": "analysis/independent_primary_checks.csv",
+      "rows": 792,
+      "exact": true
+    },
+    {
+      "table": "analysis/metric_ordering_concordance.csv",
+      "rows": 33,
+      "exact": true
+    },
+    {
+      "table": "analysis/metric_ordering_task.csv",
+      "rows": 66,
+      "exact": true
+    },
+    {
+      "table": "analysis/operating_points_all.csv",
+      "rows": 22176,
+      "exact": true
+    },
+    {
+      "table": "analysis/paired_task_bootstrap.csv",
+      "rows": 18,
+      "exact": true
+    },
+    {
+      "table": "analysis/paired_task_bootstrap_and_sign.csv",
+      "rows": 18,
+      "exact": true
+    },
+    {
+      "table": "analysis/panel_summary.csv",
+      "rows": 1344,
+      "exact": true
+    },
+    {
+      "table": "analysis/policy_path_all.csv",
+      "rows": 13200,
+      "exact": true
+    },
+    {
+      "table": "analysis/policy_path_panel.csv",
+      "rows": 400,
+      "exact": true
+    },
+    {
+      "table": "analysis/predictor_metrics.csv",
+      "rows": 132,
+      "exact": true
+    },
+    {
+      "table": "analysis/schedule_matched_comparisons.csv",
+      "rows": 6336,
+      "exact": true
+    },
+    {
+      "table": "analysis/strata_all.csv",
+      "rows": 25632,
+      "exact": true
+    },
+    {
+      "table": "analysis/task_summary.csv",
+      "rows": 3696,
+      "exact": true
+    },
+    {
+      "table": "analysis/tolerance_audit/near_boundary_exact_fractions.csv",
+      "rows": 81,
+      "exact": true
+    },
+    {
+      "table": "analysis/tolerance_audit/policy_strict_comparison.csv",
+      "rows": 35376,
+      "exact": true
+    },
+    {
+      "table": "analysis/tolerance_audit/strict_float_changes_test_effects.csv",
+      "rows": 2,
+      "exact": true
+    },
+    {
+      "table": "target_sensitivity/reference_tables/batch_control_summary.csv",
+      "rows": 6,
+      "exact": true
+    },
+    {
+      "table": "target_sensitivity/reference_tables/independent_primary_checks.csv",
+      "rows": 72,
+      "exact": true
+    },
+    {
+      "table": "target_sensitivity/reference_tables/observed_vs_fixed_label_strata.csv",
+      "rows": 48,
+      "exact": true
+    },
+    {
+      "table": "target_sensitivity/reference_tables/observed_vs_fixed_primary.csv",
+      "rows": 24,
+      "exact": true
+    },
+    {
+      "table": "target_sensitivity/reference_tables/target_comparison_summary.csv",
+      "rows": 4,
+      "exact": true
+    },
+    {
+      "table": "target_sensitivity/reference_tables/target_identity_checks.csv",
+      "rows": 12,
+      "exact": true
+    },
+    {
+      "table": "target_sensitivity/reference_tables/target_label_summary.csv",
+      "rows": 8,
+      "exact": true
+    }
+  ],
+  "scope": "All primary and target-isolation scientific CSVs recomputed from the complete score caches; archived synthetic validation fixtures excluded.",
+  "environment": "Recorded Windows Python 3.12 primary environment",
+  "fresh_installation_tested": false,
+  "scientific_tables": 358,
+  "figures_regenerated": true,
+  "validation_date": "2026-12-03"
+}

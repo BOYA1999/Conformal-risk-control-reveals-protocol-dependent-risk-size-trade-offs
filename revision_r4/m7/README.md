@@ -1,6 +1,6 @@
 # M7: released pharmacophore checkpoint reconstruction
 
-This directory supplies the code used for the pharmacophore case in the R4 manuscript (Methods 2.8, Figure 6 and SI S10–S12). R4 retains the R3 scientific results. It is separate from the 66-model primary experiment and the 210-model B-XAIC training analysis. No data, checkpoint, source archive, manuscript, review material or generated result cache is distributed here.
+This directory supplies the code used for the pharmacophore case in the R4 manuscript (Methods 2.8, Figure 6 and SI S10–S12). R4 retains the R3 scientific results. It is separate from the 66-model primary experiment and the 210-model B-XAIC training analysis. The Git directory contains executable source and configuration. The accompanying m7_inputs.zip provides the fixed official data, released checkpoint and upstream source; m7_artifacts.zip provides complete recorded atom scores, identities, references, predictions and derived numerical tables.
 
 ## Fixed official assets
 
@@ -60,7 +60,7 @@ python revision_r4/m7/predict_close_cohort.py
 python revision_r4/m7/verify_close_prediction.py
 ```
 
-They require the full main M7 run. Prediction uses every Close-test molecule, including constant atom references; it is not explanation validation. Run the figure command in the plotting environment after `new_policy_controls.py`:
+The single-graph attribution replay requires the full main M7 run. The prediction audit verifies the fixed assets directly and can run independently. Prediction uses every Close-test molecule, including constant atom references. Run the figure command in the plotting environment after `new_policy_controls.py`:
 
 ```console
 python revision_r4/m7/make_figure.py
@@ -89,3 +89,18 @@ The continuous-logit molecular AUROC for all 41,684 official Close-test rows is 
 ## Packaging validation (3 December 2026)
 
 The fixed source ZIP was actually downloaded and all 52 extracted member hashes passed. A 64-molecule run completed in 16.2 seconds in the disclosed CPU environment, with source/adapter features, edges, activations, gradients and scores exactly equal. The independent 32-graph verifier and 1,024-ID order hash passed. The publication-value audit executed without any local paper PDF or screenshot, using the preserved full cache solely to test that adapted audit entry. Raw assets were supplied from previously verified local files for this smoke. This task did not repeat the complete 24,581-molecule computation or install a fresh environment.
+
+
+## Complete archive and recorded-output replay
+
+Run python revision_r4/fetch_artifacts.py --assets m7_inputs m7_artifacts from the repository root. The fixed release tag is rechem-r4-reproducibility-20261203. The downloader restores fixed inputs under m7/ and recorded outputs under recorded/m7/.
+
+Use the primary analysis/plotting environment to run python revision_r4/replay_m7_recorded.py.
+
+The replay verifies every recorded file hash and recomputes atom AUROC/AP for all 24,581 stored molecules. Official row identities preserve duplicates when computing the 24,429-row PharmacoScore. The original signed-score, ReLU, random, reference-first and schedule-matched CRC logic is executed from the published run_m7.py AST. It reconstructs 1,010 calibration records, 10 selected policies and 5,120 per-molecule policy outcomes, verifies full prediction AUROC/AP from recorded logits and redraws Figure 6. It also recomputes the 0.4603406484 official-row mean from all 24,069 recorded single-graph atom-score vectors and matched reference masks. Outputs go to rebuild/m7_recorded/. The source-model commands above regenerate the scores from the checkpoint and structures.
+
+## Complete source execution validation
+
+The December 2026 full reproduction check regenerated all 24,581 batched attribution graphs and CRC calculations in 150.3 seconds in the disclosed CPU environment. It predicted all 40,774 unique Close-test molecules in 39.4 seconds and expanded them to the 41,684 original test rows. Fifteen numerical CSV/Parquet outputs matched the frozen recorded files byte for byte. Figure 6 pixels matched the frozen figure. The independent 32-graph, 1,024-ID-order and complete prediction-cohort checks passed. Details are in ../validation/m7_full_reproduction.json.
+
+This check used the fixed, hash-verified official assets in the mirrored input bundle and the existing CPU environment. A new environment installation and the full single-graph 24,069-molecule sensitivity were not repeated in this check. Public transfer checks are recorded separately. The published PharmacoScore discrepancy is unchanged.

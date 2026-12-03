@@ -70,9 +70,11 @@
     {
       "file": "predict_close_cohort.py",
       "candidate_sha256": "6b97d2f27a8154f1d960dbca772d07ce35a4c5b85aaa128c68aa539402e0efc3",
-      "public_sha256": "05829fc4f10c810af797c1dee43f7a2d98966c9d96d71ba114f6a4038d27d38a",
+      "public_sha256": "be9b5a7c4551156b1fdf054e75fe9ea7ef3f337884503f92c8c075aed20c914c",
       "changes": [
-        "Create nested prediction output directory."
+        "Create nested prediction output directory.",
+        "Validate fixed input/source assets directly; prediction inference can run independently of the attribution output summary. Predictions, labels, ordering and metric calculation are unchanged.",
+        "Validate fixed input/source assets directly; prediction inference can run independently of the attribution output summary. Predictions, labels, ordering and metric calculation are unchanged."
       ]
     },
     {

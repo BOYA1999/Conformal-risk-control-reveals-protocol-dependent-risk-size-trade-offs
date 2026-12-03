@@ -11,8 +11,8 @@ U=R/'upstream/pharmaco-explainer-f40599677e52574b86d8e7ccc6dc842471519cbd'
 def module(name,path):
     spec=importlib.util.spec_from_file_location(name,path); m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);return m
 torch.set_num_threads(1);torch.use_deterministic_algorithms(True);RDLogger.DisableLog('rdApp.warning')
-for item in json.loads((R/'outputs/execution_summary.json').read_text())['manifest']:
-    assert hashlib.sha256((R/'inputs'/item['file']).read_bytes()).hexdigest()==item['sha256']
+from fetch_assets import verify_assets
+verify_assets()
 f=pd.read_parquet(R/'inputs/k4_2ar_split.parquet',columns=['ID','smiles','y','split','split_close_set']);cohort=f[f.split_close_set=='test'].copy();assert cohort.split.eq('test').all();unique=cohort.drop_duplicates('ID');assert set(unique.y)=={0,1}
 assert not (set(unique.ID)&set(f.loc[f.split_close_set.isin(['train','val']),'ID']))
 m=module('gcn_model',U/'src/training/mat/gcn_model.py');g=module('g',U/'src/dataset_preparation/graph_generation.py');c=torch.load(R/'inputs/best_model_gcn_split_close_set.pth',map_location='cpu',weights_only=False);hp=c['hyperparams']

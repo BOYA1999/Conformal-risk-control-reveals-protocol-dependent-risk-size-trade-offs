@@ -1,0 +1,222 @@
+{
+  "status": "PASS",
+  "date": "2026-12-03",
+  "input_route": "Three hash-verified official assets and the 52-file pinned source, packaged in m7_inputs.zip. Source URL transfer stalled during this session; exact recorded upstream files were used for this local source execution. Release download verification is recorded separately.",
+  "checkpoint_and_raw_assets": [
+    {
+      "file": "k4_2ar_split.parquet",
+      "bytes": 531373003,
+      "sha256": "42e27f2ef90e36c636018a300984f1fca09889951483236dba1f17c8dce06db7",
+      "pass": true
+    },
+    {
+      "file": "k4_2ar_labels.parquet",
+      "bytes": 18366664,
+      "sha256": "2b8e6cb4bfdaa8c180695d6df405c8dde8c3c25cdeda52481fb03f0ad45114cb",
+      "pass": true
+    },
+    {
+      "file": "best_model_gcn_split_close_set.pth",
+      "bytes": 2982101,
+      "sha256": "1548a2942559b3c4705f95b510cc3dba30d23107e7f8d4ef1a76c04ad23b9c4b",
+      "pass": true
+    }
+  ],
+  "source_scoring_molecules": 24581,
+  "source_scoring_and_crc_elapsed_seconds": 150.2657843999914,
+  "source_adapter_paired_graphs": 12288,
+  "source_features_and_edges_exact": true,
+  "source_adapter_scores_exact": true,
+  "prediction_unique_molecules": 40774,
+  "prediction_official_rows": 41684,
+  "prediction_elapsed_seconds": 39.360401100013405,
+  "full_numerical_files": [
+    {
+      "file": "outputs/full_attributions.parquet",
+      "sha256": "eca2a15db81c2e80bf49e3e45becda92259f39f9bc89a61aa3abbc718983069a",
+      "exact_to_frozen": true
+    },
+    {
+      "file": "outputs/full_per_molecule.csv",
+      "sha256": "c7abd580cee66c436d3f8e55664f644e3550b9ec3e4f24adf95c8446f6418f69",
+      "exact_to_frozen": true
+    },
+    {
+      "file": "outputs/selected_slice.csv",
+      "sha256": "6561439e63d1827bb935660aae5ab8a9a88d183634ace818b83cf755d490fb3f",
+      "exact_to_frozen": true
+    },
+    {
+      "file": "outputs/pharmacoscore_populations.csv",
+      "sha256": "d9e8087961dedc81e7917a2ce4fb9f993e608dfdec90c52dc1644bef20bd228a",
+      "exact_to_frozen": true
+    },
+    {
+      "file": "outputs/crc_summary.csv",
+      "sha256": "3b85775070a756b69064e8e25790fb133ae58cb9a8ad56a3eff1be3b94015505",
+      "exact_to_frozen": true
+    },
+    {
+      "file": "outputs/crc_calibration_curves.csv",
+      "sha256": "a39623875085f9acaf8ea57eb917679a20efaa85c53baf99c0a6d957e8ecf97a",
+      "exact_to_frozen": true
+    },
+    {
+      "file": "outputs/crc_test_molecules.csv",
+      "sha256": "c1122a9d0e73cf81fd815e562c8431c896e6c057f3e04b087f24697d4230c2bd",
+      "exact_to_frozen": true
+    },
+    {
+      "file": "outputs/new_policy_descriptive_controls.csv",
+      "sha256": "6b30964044ebccf4723791068151fe0ed01b6a8dc670289081353f7e020911af",
+      "exact_to_frozen": true
+    },
+    {
+      "file": "outputs/new_policy_equal_size_control_index.csv",
+      "sha256": "95034945720e66f0a6f181b1473262b5e3b1e9304f39b6c393120fc19950cbf4",
+      "exact_to_frozen": true
+    },
+    {
+      "file": "outputs/new_policy_equal_size_control_inclusive.csv",
+      "sha256": "b7f87254891b6371c2579b7421aada499054d86f9d09c47bdfdd06483eeeaba8",
+      "exact_to_frozen": true
+    },
+    {
+      "file": "paper_evidence/normalization_per_molecule.csv",
+      "sha256": "5b13e3b88ba05d585c8c4273a78cd162ca00a9504602eb591de8cb5d53755da7",
+      "exact_to_frozen": true
+    },
+    {
+      "file": "paper_evidence/normalization_population_comparison.csv",
+      "sha256": "19c58dfa82bd998917fe2eaf4b721764e82484f14b53bfb11e18b451b3f84cdf",
+      "exact_to_frozen": true
+    },
+    {
+      "file": "paper_evidence/close_prediction/predictions_unique.csv",
+      "sha256": "5d6a28da581e880fc026bb6a98da87a332d4caa661fe8d500f84d8c64dc1001a",
+      "exact_to_frozen": true
+    },
+    {
+      "file": "paper_evidence/close_prediction/predictions_official_rows.csv",
+      "sha256": "622b5668b6c815656341bc77b7a7d1b456a6225a621429b1f3857674c7e3b100",
+      "exact_to_frozen": true
+    },
+    {
+      "file": "paper_evidence/close_prediction/prediction_metrics.csv",
+      "sha256": "3e74af6bdb52df46965afe7521a59f20df4934eddf63802b8738ef1a9e7933d5",
+      "exact_to_frozen": true
+    }
+  ],
+  "independent_graph_replay": "32 graphs in a separate process; exact recorded slice ID order verified",
+  "independent_predictions": {
+    "status": "PASS",
+    "official_row_order_labels_exact_to_raw_cohort": true,
+    "unique_ID_order_exact_to_raw_first_occurrence": true,
+    "saved_logit_continuous_AUROC_AP_exact": true,
+    "thresholded_AUROC_equals_balanced_accuracy": true,
+    "new_prediction_not_explanation_validation": true
+  },
+  "figure6_pixels_equal_to_frozen": true,
+  "recorded_replay": {
+    "status": "PASS",
+    "attribution_molecules": 24581,
+    "official_eligible_rows": 24429,
+    "official_pharmacoscore": 0.46034012848326344,
+    "official_pharmacoscore_sd_ddof0": 0.19204403959010757,
+    "published_mean": 0.467,
+    "difference_from_published": -0.006659871516736582,
+    "single_graph_replay": {
+      "unique_graphs": 24069,
+      "official_eligible_rows": 24429,
+      "unique_pharmacoscore": 0.45977696815108393,
+      "official_pharmacoscore": 0.46034064841846606,
+      "scope": "Recomputed from all recorded single-graph atom score vectors and reference masks"
+    },
+    "prediction_unique": 40774,
+    "prediction_official_rows": 41684,
+    "prediction_metrics": [
+      {
+        "population": "unique_IDs",
+        "n": 40774,
+        "positive": 24084,
+        "negative": 16690,
+        "continuous_logit_auroc": 0.9607980690511112,
+        "continuous_logit_ap": 0.9656739064978543,
+        "sigmoid_float32_auroc": 0.960797882466291,
+        "sigmoid_float32_ap": 0.9657282996529721,
+        "source_thresholded_auc": 0.8966116296178872,
+        "source_accuracy": 0.9015058615784569,
+        "source_precision": 0.9108927108927108,
+        "source_recall": 0.9236007307756187,
+        "thresholded_f1": 0.917202704931552,
+        "tp": 22244,
+        "fp": 2176,
+        "tn": 14514,
+        "fn": 1840,
+        "threshold_rule": "source float32 sigmoid probability >0.5"
+      },
+      {
+        "population": "official_rows_duplicates_retained",
+        "n": 41684,
+        "positive": 24444,
+        "negative": 17240,
+        "continuous_logit_auroc": 0.9612722825713473,
+        "continuous_logit_ap": 0.9655824522202548,
+        "sigmoid_float32_auroc": 0.9612721223965304,
+        "sigmoid_float32_ap": 0.9656371863251382,
+        "source_thresholded_auc": 0.897187073934987,
+        "source_accuracy": 0.9015929373380673,
+        "source_precision": 0.9106840022611645,
+        "source_recall": 0.9226804123711341,
+        "thresholded_f1": 0.9166429587482219,
+        "tp": 22554,
+        "fp": 2212,
+        "tn": 15028,
+        "fn": 1890,
+        "threshold_rule": "source float32 sigmoid probability >0.5"
+      }
+    ],
+    "table_comparisons": {
+      "pharmacoscore_populations.csv": {
+        "rows": 4,
+        "maximum_numeric_tolerance": 1e-12
+      },
+      "crc_calibration_curves.csv": {
+        "rows": 1010,
+        "maximum_numeric_tolerance": 1e-12
+      },
+      "crc_summary.csv": {
+        "rows": 10,
+        "maximum_numeric_tolerance": 1e-12
+      },
+      "crc_test_molecules.csv": {
+        "rows": 5120,
+        "maximum_numeric_tolerance": 1e-12
+      },
+      "new_policy_descriptive_controls.csv": {
+        "rows": 20,
+        "maximum_numeric_tolerance": 1e-12
+      },
+      "new_policy_equal_size_control_index.csv": {
+        "rows": 512,
+        "maximum_numeric_tolerance": 1e-12
+      },
+      "new_policy_equal_size_control_inclusive.csv": {
+        "rows": 512,
+        "maximum_numeric_tolerance": 1e-12
+      }
+    },
+    "source_crc": "Executed unchanged calibration and set-selection AST from m7/run_m7.py",
+    "scope": "Replay of recorded scores and predictions; model inference is the separate m7 source workflow"
+  },
+  "runtime": {
+    "python": "3.12.0",
+    "torch": "2.11.0+cpu",
+    "rdkit": "2026.03.3",
+    "device": "CPU",
+    "threads": 1,
+    "fresh_environment_installation_tested": false
+  },
+  "full_single_graph_24069_replay_in_this_session": false,
+  "scope": "Complete 24,581-graph batched source scoring, calibration, full Close prediction, publication normalization audit and recorded-output replay were executed in the previously disclosed CPU environment. The published mean discrepancy remains unresolved."
+}

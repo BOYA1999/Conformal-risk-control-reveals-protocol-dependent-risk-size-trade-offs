@@ -1,6 +1,6 @@
 # Third-party notices
 
-The source-alignment adapter follows the GCN and molecular features in Adam Sulek et al., pharmaco-explainer, commit f40599677e52574b86d8e7ccc6dc842471519cbd. The retained/derived source functionality is subject to the upstream MIT notice below. The pinned source archive itself is fetched rather than included in this repository.
+The source-alignment adapter follows the GCN and molecular features in Adam Sulek et al., pharmaco-explainer, commit f40599677e52574b86d8e7ccc6dc842471519cbd. The retained/derived source functionality is subject to the upstream MIT notice below. The pinned source archive is available from its official URL and the m7_inputs.zip release asset.
 
 MIT License
 
@@ -25,4 +25,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-The raw tables and checkpoint are obtained from the official klimczakjakubdev/pharmaco-explainer Hugging Face dataset at revision fb38e88acd4b486a4ba9df74dccfa701e05d01b1, licensed CC BY 4.0. They are not distributed here. Attribution and source-paper citation are given in README.md and fixed URLs in asset_sources.json.
+The raw tables and checkpoint are obtained from the official klimczakjakubdev/pharmaco-explainer Hugging Face dataset at revision fb38e88acd4b486a4ba9df74dccfa701e05d01b1, licensed CC BY 4.0. The m7_inputs.zip release asset retains their original bytes. Attribution and source-paper citation are given in README.md and fixed URLs in asset_sources.json.
+
+
+The separate m7_inputs.zip mirrors the three unmodified official CC BY 4.0 assets and the pinned MIT source, with original notices and the accompanying ASSET_ATTRIBUTION.md. The m7_artifacts.zip contains derived scores and predictions with source attribution, full population identities and change indications. Both asset manifests retain fixed SHA-256 values.

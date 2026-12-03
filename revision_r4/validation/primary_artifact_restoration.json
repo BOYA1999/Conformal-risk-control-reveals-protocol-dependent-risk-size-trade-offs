@@ -1,0 +1,453 @@
+{
+  "status": "PASS",
+  "scope": "Restore labels and reference masks from the pinned input graphs and verify all recorded arrays.",
+  "caches": 72,
+  "arrays": 1296,
+  "all_array_values_exact": true,
+  "original_npz_bytes_exact": 72,
+  "rows": [
+    {
+      "cache": "scores/bxaic__B__gcn__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__B__gcn__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__B__gcn__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__B__gin__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__B__gin__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__B__gin__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__indole__gcn__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__indole__gcn__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__indole__gcn__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__indole__gin__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__indole__gin__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__indole__gin__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__P__gcn__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__P__gcn__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__P__gcn__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__P__gin__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__P__gin__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__P__gin__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__PAINS__gcn__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__PAINS__gcn__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__PAINS__gcn__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__PAINS__gin__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__PAINS__gin__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__PAINS__gin__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__rings-count__gcn__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__rings-count__gcn__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__rings-count__gcn__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__rings-count__gin__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__rings-count__gin__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__rings-count__gin__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__rings-max__gcn__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__rings-max__gcn__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__rings-max__gcn__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__rings-max__gin__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__rings-max__gin__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__rings-max__gin__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__X__gcn__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__X__gcn__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__X__gcn__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__X__gin__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__X__gin__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/bxaic__X__gin__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__benzene__gcn__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__benzene__gcn__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__benzene__gcn__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__benzene__gin__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__benzene__gin__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__benzene__gin__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__logic10__gcn__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__logic10__gcn__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__logic10__gcn__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__logic10__gin__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__logic10__gin__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__logic10__gin__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__logic7__gcn__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__logic7__gcn__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__logic7__gcn__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__logic7__gin__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__logic7__gin__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__logic7__gin__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__logic8__gcn__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__logic8__gcn__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__logic8__gcn__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__logic8__gin__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__logic8__gin__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "scores/google__logic8__gin__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "target_sensitivity/scores/bxaic__rings-count__gcn__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "target_sensitivity/scores/bxaic__rings-count__gcn__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "target_sensitivity/scores/bxaic__rings-count__gcn__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "target_sensitivity/scores/bxaic__rings-count__gin__seed123.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "target_sensitivity/scores/bxaic__rings-count__gin__seed2026.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    },
+    {
+      "cache": "target_sensitivity/scores/bxaic__rings-count__gin__seed42.npz",
+      "arrays_verified": 18,
+      "array_values_exact": true,
+      "original_npz_bytes_exact": true
+    }
+  ],
+  "original_checkpoints_verified": 66,
+  "checkpoint_payload_fields": [
+    "family",
+    "model",
+    "seed",
+    "state_dict",
+    "task"
+  ],
+  "checkpoint_private_path_or_contact_flags": 0,
+  "data_acquisition": "All 22 pinned primary inputs were checked by SHA-256 before restoring the omitted label/reference arrays.",
+  "public_asset_scope": "72 numerical caches retain four attribution methods, logits and alignment indices; original labels and reference masks are restored locally from the official source inputs."
+}

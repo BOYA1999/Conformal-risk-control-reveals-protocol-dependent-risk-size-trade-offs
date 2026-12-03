@@ -7,11 +7,11 @@ python -m pip install --extra-index-url https://download.pytorch.org/whl/cu128 -
 python revision_r4/fetch_inputs.py --scope primary
 ```
 
-The first command records the intended installation, not a claim that a new environment installation was tested during this synchronization. `fetch_inputs.py` obtains 22 version-pinned primary files and validates their SHA256 values. `--verify-only` validates existing files without downloading. B-XAIC-only training can use `--scope bxaic`; M7 assets use `--scope m7` or its module-specific acquisition command. All upstream reuse terms still apply; raw files are not redistributed here.
+The first command records the intended installation, not a claim that a new environment installation was tested during this synchronization. `fetch_inputs.py` obtains 22 version-pinned primary files and validates their SHA256 values. `--verify-only` validates existing files without downloading. B-XAIC-only training can use `--scope bxaic`; M7 assets use `--scope m7` or its module-specific acquisition command. All upstream reuse terms still apply. The tagged release includes the permitted B-XAIC raw-input mirror; Graph Attribution raw files are fetched directly from the fixed official source.
 
 ## Original 66-checkpoint comparison
 
-Place the original checkpoint files in `revision_r4/checkpoints/`. Their exact filenames, sizes and hashes are in `provenance/frozen_checkpoints.json`. These original artifacts are not included in this code-only repository and have no invented download URL. Freshly trained models must not be substituted for them. Input and checkpoint hashes are checked before primary scoring.
+Download the original checkpoints and recorded scores with `python revision_r4/fetch_artifacts.py --assets primary_artifacts analysis_artifacts bxaic_inputs`. The downloader installs all 66 original checkpoint files in `revision_r4/checkpoints/`. Their exact filenames, sizes and hashes are in `provenance/frozen_checkpoints.json`. Input and checkpoint hashes are checked before primary scoring. [Complete release instructions](COMPLETE_REPRODUCTION.md) explain reconstruction from saved scores and re-evaluation from the original weights.
 
 ```sh
 python revision_r4/run_rebuild.py preflight
@@ -64,3 +64,7 @@ This trains 210 fresh models; it does not reconstruct the original 66 checkpoint
 Four representative preflight cells passed repeat and metadata-independence checks. Three complete cells covering both dataset families were rescored and analyzed: all 54 score/identity arrays and their NPZ hashes matched the frozen reference; 15 per-cell CSVs were byte-identical and 1,068 derived arrays matched exactly. Independent explicit reconstruction checked 36 primary operating points. Figure 1 and Figure 2 were regenerated. A 96,488-byte pinned input was actually downloaded and verified, and a deliberate stale-analysis hash was rejected and restored. See `validation/primary_representative_run.json` and `validation/primary_entrypoint_checks.json`.
 
 This synchronization did not rerun all 66 primary cells, the complete target/tolerance analysis or 210-model training. Those full executions were performed in the underlying revision; the present validation is limited to the stated representative operations. Raw inputs, molecular scores, weights, manuscript files and review correspondence are excluded from version control.
+
+## Full tagged-release validation
+
+The subsequent artifact release was tested with all 66 original model checkpoints: all score archives matched their original NPZ hashes. Complete cached-score replay reproduced 358 scientific CSV tables exactly. All 72 primary and target-sensitivity score archives were restored exactly. See validation/primary_full_inference.json, validation/primary_recorded_replay.json and validation/primary_artifact_restoration.json. The representative checks above describe the earlier code-only release.

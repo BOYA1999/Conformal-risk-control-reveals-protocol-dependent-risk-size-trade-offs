@@ -8,3 +8,7 @@ __pycache__/
 m7/inputs/
 m7/upstream/
 m7/upstream_code.zip
+
+/recorded/
+/_downloads/
+/rebuild_rescore/
